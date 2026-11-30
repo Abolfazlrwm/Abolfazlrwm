@@ -1,18 +1,23 @@
-# Hi, I'm Abolfazl Ranjbaran 👋
+# Abolfazl Ranjbaran
 
-**Machine Learning engineer** — I build ML the way production teams do:
-structured codebases, tests that run in CI, evaluation numbers you can re-run,
-and releases you can audit.
+ML engineer and C++ developer. Both halves of my work are built the same way:
+tagged releases, CI that actually gates merges, numbers you can re-run, and
+demos that open in a browser.
 
-- 🔭 **Main work:** [Machine-Learning](https://github.com/Abolfazlrwm/Machine-Learning) — a production-shaped ML portfolio (v2.12.0, 20 tagged releases)
-- 🌐 **Portfolio site:** [abolfazlrwm-ml-portfolio.vercel.app](https://abolfazlrwm-ml-portfolio.vercel.app)
-- 📚 **Documentation:** [abolfazlrwm.github.io/Machine-Learning](https://abolfazlrwm.github.io/Machine-Learning/)
-- 🤖 **Live demos:** [Persian RAG assistant](https://huggingface.co/spaces/Abol0pati/farsi-rag-assistant) · [GPT from scratch in your browser](https://huggingface.co/spaces/Abol0pati/tiny-gpt-fa)
-- 📫 **Contact:** ranjbaran.ar85@gmail.com
+- **Machine-Learning** — production-shaped ML portfolio (20 tagged releases):
+  [repo](https://github.com/Abolfazlrwm/Machine-Learning) ·
+  [docs](https://abolfazlrwm.github.io/Machine-Learning/) ·
+  [site](https://abolfazlrwm-ml-portfolio.vercel.app) ·
+  [Persian RAG demo](https://huggingface.co/spaces/Abol0pati/farsi-rag-assistant) ·
+  [TinyGPT in your browser](https://huggingface.co/spaces/Abol0pati/tiny-gpt-fa)
+- **Car-Rental-System** — a complete rental desk in dependency-free C++17:
+  [repo](https://github.com/Abolfazlrwm/Car-Rental-System) ·
+  [live demo](https://abolfazlrwm.github.io/Car-Rental-System/demo.html)
+- **Contact:** ranjbaran.ar85@gmail.com
 
----
+## Featured work
 
-## Featured work — `Machine-Learning`
+### `Machine-Learning`
 
 | Project | What makes it interesting | Headline number |
 |---|---|---|
@@ -25,20 +30,29 @@ and releases you can audit.
 
 **Engineering decisions are written down:** [11 ADRs](https://abolfazlrwm.github.io/Machine-Learning/adr/) — why RRF, why a contract test pins the embedding dimensions (a real 768-vs-384 drift incident), why CI runs network-free, why the unflattering numbers stay published.
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Abolfazlrwm&show_icons=true&hide_border=true&bg_color=1a1b26&title_color=7aa2f7&icon_color=ffd21e&text_color=e6e8ef)
+### `Car-Rental-System`
 
-## Stack
+A car-rental desk with no third-party libraries: the AVL tree, hash table,
+priority queue and doubly linked list it runs on are written by hand, and so
+are the PNG encoder, the PDF writer and the SHA-256 behind the salted logins.
+Booking rules are enforced the way a real desk enforces them — date-overlap
+rejection, a waitlist that auto-books freed windows, driving-license expiry
+checks, odometer-based service intervals — and every privileged action lands
+in an append-only audit trail.
 
-![Python](https://img.shields.io/badge/Python-3.12-3776ab?style=flat&labelColor=1a1b26)
-![NumPy](https://img.shields.io/badge/NumPy-core-4dabcf?style=flat&labelColor=1a1b26)
-![scikit-learn](https://img.shields.io/badge/scikit-learn-ff8c00?style=flat&labelColor=1a1b26)
-![FAISS](https://img.shields.io/badge/FAISS-retrieval-2e51a2?style=flat&labelColor=1a1b26)
-![FastAPI](https://img.shields.io/badge/FastAPI-serving-009485?style=flat&labelColor=1a1b26)
-![Streamlit](https://img.shields.io/badge/Streamlit-UI-ff4b4b?style=flat&labelColor=1a1b26)
-![Docker](https://img.shields.io/badge/Docker-deploy-2496ed?style=flat&labelColor=1a1b26)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-CI-262a3b?style=flat&labelColor=1a1b26)
+- 5,650 checks green on every push: gcc + clang on Linux, MSVC on Windows,
+  CMake/ctest on all three, ASan/UBSan, coverage, clang-format enforcement
+- The same `mainApp.cpp` compiled to WebAssembly runs in the browser —
+  log in as `admin / manager123` and run option 10; the CSV/JSON reports the
+  program writes arrive under the terminal as downloads
+- Releases for Windows / Linux / macOS / static Android (Termux-ready) /
+  Windows-on-ARM / browser:
+  [latest release](https://github.com/Abolfazlrwm/Car-Rental-System/releases/latest)
+- The [changelog](https://github.com/Abolfazlrwm/Car-Rental-System/blob/main/CHANGELOG.md)
+  documents every release since v1.0, including the v1.0 → v2.0 rebuild story
+  (fixed segfaults, memory leaks, an income double-count)
 
 <!--
-Fine print: every number above is reproducible from committed code and seeds —
-see the repository's README and the Engineering Decision Records page.
+Every number above is reproducible from committed code and seeds —
+see each repository's README and CI logs.
 -->
