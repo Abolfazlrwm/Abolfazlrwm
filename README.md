@@ -13,6 +13,9 @@ demos that open in a browser.
 - **Car-Rental-System** — a complete rental desk in dependency-free C++17:
   [repo](https://github.com/Abolfazlrwm/Car-Rental-System) ·
   [live demo](https://abolfazlrwm.github.io/Car-Rental-System/demo.html)
+- **MyGit** — a tiny version control system built from scratch in C++17:
+  [repo](https://github.com/Abolfazlrwm/My-Git) ·
+  [latest release](https://github.com/Abolfazlrwm/My-Git/releases/latest)
 - **Contact:** ranjbaran.ar85@gmail.com
 
 ## Featured work
@@ -51,6 +54,27 @@ in an append-only audit trail.
 - The [changelog](https://github.com/Abolfazlrwm/Car-Rental-System/blob/main/CHANGELOG.md)
   documents every release since v1.0, including the v1.0 → v2.0 rebuild story
   (fixed segfaults, memory leaks, an income double-count)
+
+### `MyGit`
+
+A version control system written to learn why git is shaped the way it is —
+about 1,700 lines of C++17 with no third-party libraries, down to the SHA-256
+in `src/SHA256.cpp` and the LCS-based diff. Branches and tags are one-line
+ref files under `.mygit/refs/`, HEAD is symbolic, `checkout` refuses to run
+over unsaved work, and `merge` fast-forwards or refuses rather than inventing
+a merge commit the object model cannot represent. What is missing is written
+down too: the README leads with the limitations (three-way merge, remotes,
+stash), and the
+[changelog](https://github.com/Abolfazlrwm/My-Git/blob/main/CHANGELOG.md)
+tracks the hash function's history from `std::hash` to FNV-1a to SHA-256.
+
+- 79 end-to-end checks in a plain bash script — one of them demands the
+  object store name files exactly like an independent `sha256sum`, so the
+  content-addressing cannot silently regress
+- CI gates every push on gcc + clang (Linux), MinGW g++ and an MSVC compile
+  check (Windows) and clang (macOS); releases attach binaries for all four
+  platforms plus a static Android arm64 build (NDK, Termux-ready):
+  [latest release](https://github.com/Abolfazlrwm/My-Git/releases/latest)
 
 <!--
 Every number above is reproducible from committed code and seeds —
