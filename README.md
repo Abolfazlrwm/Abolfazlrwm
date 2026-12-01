@@ -68,9 +68,13 @@ stash), and the
 [changelog](https://github.com/Abolfazlrwm/My-Git/blob/main/CHANGELOG.md)
 tracks the hash function's history from `std::hash` to FNV-1a to SHA-256.
 
-- 79 end-to-end checks in a plain bash script — one of them demands the
+- 123 end-to-end checks in a plain bash script — one of them demands the
   object store name files exactly like an independent `sha256sum`, so the
-  content-addressing cannot silently regress
+  content-addressing cannot silently regress, and one replays the
+  same-second commit-id collision that `ctime()` used to allow
+- `diff` groups edits into git-style `@@` hunks with real SGR colors on a
+  tty, and every number in docs/BENCHMARKS.md is re-measurable with the
+  committed harness against git on the same machine
 - CI gates every push on gcc + clang (Linux), MinGW g++ and an MSVC compile
   check (Windows) and clang (macOS); releases attach binaries for all four
   platforms plus a static Android arm64 build (NDK, Termux-ready):
