@@ -58,32 +58,33 @@ in an append-only audit trail.
 ### `MyGit`
 
 A version control system written to learn why git is shaped the way it is —
-about 2,400 lines of C++17 with no third-party libraries, down to the SHA-256
-in `src/SHA256.cpp`, the LCS-based diff and the three-way merge. Branches and
-tags are one-line ref files under `.mygit/refs/`, HEAD is symbolic, and
-`checkout` refuses to run over unsaved work. Diverged branches now merge for
-real: a closest-common-ancestor base, per-file resolution, git-style conflict
-markers, an `Unmerged paths:` section in `status` and `merge --abort` — with
-two-parent commit records that v1.4 repositories read unchanged. What is
-missing is written down too: the README leads with the limitations (rename
-detection, remotes, stash), and the
+about 6,000 lines of C++17 with no third-party libraries, down to the SHA-256
+in `src/SHA256.cpp`, the LCS-based diff and the three-way merge engine.
+Branches and tags are one-line ref files, HEAD is symbolic, and the daily
+loop runs end to end: rename-aware three-way merges with git-style conflict
+markers, `revert` and `cherry-pick` over the same engine, `grep`, `blame`,
+`stash`, `pre-commit`/`post-commit` hooks, local remotes with
+`push`/`fetch`/`pull` and a `clone` — file names with spaces included,
+since the format 2 index shipped with a self-upgrading migration. What is
+still missing is written down too: the README leads with the limitations
+(no network transport, no packfiles), and the
 [changelog](https://github.com/Abolfazlrwm/My-Git/blob/main/CHANGELOG.md)
 tracks the hash function's history from `std::hash` to FNV-1a to SHA-256.
 
-- 182 end-to-end checks in a plain bash script — one of them demands the
-  object store name files exactly like an independent `sha256sum`, so the
-  content-addressing cannot silently regress, another replays the
-  same-second commit-id collision that `ctime()` used to allow, and a
-  whole battery pins the merge: auto-resolved edits, conflict markers,
-  resolution and abort semantics, unrelated-histories refusal
+- 649 end-to-end checks in a plain bash script — one demands the object
+  store name files exactly like an independent `sha256sum`, another replays
+  the same-second commit-id collision `ctime()` used to allow, a battery
+  pins the merge (auto-resolutions, conflict markers, abort semantics), and
+  one runs the whole daily loop over file names with spaces, both directions
+  of the index migration included
 - `diff` groups edits into git-style `@@` hunks with real SGR colors on a
   tty, and every number in docs/BENCHMARKS.md is re-measurable with the
   committed harness against git on the same machine
 - CI gates every push on gcc + clang (Linux), MinGW g++ and an MSVC compile
-  check (Windows) and clang (macOS); releases attach binaries for all four
-  platforms plus a static Android arm64 build (NDK, Termux-ready):
+  check (Windows), clang (macOS) plus an ASan/UBSan run of the whole suite;
+  releases attach binaries for all four platforms plus a static Android
+  arm64 build (NDK, Termux-ready):
   [latest release](https://github.com/Abolfazlrwm/My-Git/releases/latest)
-
 <!--
 Every number above is reproducible from committed code and seeds —
 see each repository's README and CI logs.
