@@ -36,6 +36,12 @@ abolfazl:
   reach_me: abolfazlranjbaran.dev@gmail.com
 ```
 
+## مشارکت‌های منتخب در پروژه‌های متن‌باز
+
+- **GenOffice · پیگیری تغییرات در Word.** پردازش تغییرات را اصلاح کردم تا بتوان حذف یک پیوند را پذیرفت یا رد کرد، بدون اینکه ویرایش‌های دیگرِ همان پاراگراف از فهرست تغییرات ناپدید شوند. [PR ادغام‌شدهٔ ۳۰۱۳](https://github.com/genspark-ai/genoffice/pull/3013)
+- **CodeTree · ابزار توسعه‌دهندگان.** خروجی HTML تعاملی برای گزارش مخزن اضافه کردم؛ هم از خط فرمان و هم از رابط گرافیکی می‌توان گزارش را در یک فایل ذخیره کرد و آفلاین دید. [PR ادغام‌شدهٔ ۲](https://github.com/rezamardani01/codetree/pull/2)
+- **Macron-Agent · رابط دسکتاپ چندسکویی.** نمایش مسیر خانه را اصلاح کردم تا پوشه‌ای که فقط ابتدای نامش با پوشهٔ خانه یکسان است، به‌اشتباه زیر `~` نمایش داده نشود. برای مسیرهای POSIX و حفظ رفتار ویندوز تست رگرسیون اضافه کردم. [PR ادغام‌شدهٔ ۱۵](https://github.com/Metixpro/Macron-Agent/pull/15)
+
 ## 🧰 تکنولوژی‌ها
 
 <p align="center"><img src="./assets/stack.svg" alt="Python, Django, FastAPI, PHP, Laravel, Vue, TypeScript, Next.js, Go, C++, Qt, Kotlin, PostgreSQL, Redis, RabbitMQ, Docker, Kubernetes, GitHub Actions, Prometheus, Nginx, Linux, SQLite"></p>
