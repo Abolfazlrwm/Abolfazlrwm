@@ -1,0 +1,125 @@
+{
+  "user": "Abolfazlrwm",
+  "neofetch": {
+    "handle": "abolfazl@github",
+    "info": [
+      ["OS", "Isfahan, Iran"],
+      ["Uptime", "{uptime}"],
+      ["Host", "Isfahan University of Technology"],
+      ["Kernel", "Full-stack · AI · DevOps"],
+      ["Shell", "Laravel/Vue · Django/FastAPI"],
+      ["Languages.Code", "{languages}"],
+      ["Languages.Human", "Persian, English"],
+      ["Now.Building", "patriki · patrik-vpn · hesab"],
+      ["Now.Learning", "Rust"]
+    ],
+    "contact": [
+      ["Email", "abolfazlranjbaran.dev@gmail.com"],
+      ["Telegram", "@Abolfazl_rwm"],
+      ["LinkedIn", "Abolfazl Ranjbaran"],
+      ["Hugging Face", "Abol0pati"]
+    ]
+  },
+  "featured": [
+    {
+      "repo": "code-city",
+      "title": "Code City",
+      "title_fa": "شهر کد · Code City",
+      "tag": "LIVE",
+      "tag_fa": "زنده",
+      "stack": "Three.js · TypeScript · no backend",
+      "en": "Explore any public GitHub repo as a living 3D city: folders become districts, files towers, imports roads, and the latest CI run sets the weather.",
+      "fa": "هر مخزن عمومی گیت‌هاب را مثل یک شهر سه‌بعدی زنده بگردید: پوشه‌ها محله، فایل‌ها برج، importها خیابان و آخرین اجرای CI وضعیت هوا."
+    },
+    {
+      "repo": "sokhan",
+      "title": "Sokhan",
+      "title_fa": "سخن · Sokhan",
+      "tag": "LIVE DEMO",
+      "tag_fa": "دموی زنده",
+      "stack": "FastAPI · Whisper · Docker",
+      "en": "Persian speech-to-text in the browser: audio never leaves your device. Self-host it for subtitles, a searchable archive, Telegram and MCP.",
+      "fa": "تبدیل گفتار فارسی به متن در مرورگر، بدون خروج صدا از دستگاه. نسخهٔ خودمیزبان: زیرنویس، آرشیو قابل جست‌وجو، تلگرام و MCP."
+    },
+    {
+      "repo": "Machine-Learning",
+      "title": "Machine Learning",
+      "title_fa": "یادگیری ماشین",
+      "tag": "2 DEMOS",
+      "tag_fa": "۲ دمو",
+      "stack": "NumPy · FastAPI · Pyodide",
+      "en": "A Persian RAG assistant with numbered citations, plus TinyGPT: a transformer on an autograd engine written from scratch in NumPy.",
+      "fa": "دستیار RAG فارسی با ارجاع شماره‌دار و TinyGPT؛ ترنسفورمری روی موتور مشتق‌گیری خودکار که از صفر با NumPy نوشته شده."
+    },
+    {
+      "repo": "patrik-vpn",
+      "title": "PATRIK VPN",
+      "title_fa": "PATRIK VPN",
+      "tag": "MVP",
+      "tag_fa": "MVP",
+      "stack": "Go · Tauri · Kotlin · Next.js",
+      "en": "A WireGuard VPN product in one repo: Go control plane, Tauri desktop and Kotlin Android apps. It says Connected only after a real handshake.",
+      "fa": "محصول VPN مبتنی بر WireGuard در یک مخزن: کنترل‌پلین Go، اپ دسکتاپ Tauri و اندروید Kotlin. «متصل» فقط بعد از handshake واقعی."
+    },
+    {
+      "repo": "nobat",
+      "title": "Nobat",
+      "title_fa": "نوبت · Nobat",
+      "tag": "DEMO",
+      "tag_fa": "دمو",
+      "stack": "Laravel 12 · Vue 3",
+      "en": "Multi-tenant booking for Persian businesses: Jalali calendar, ZarinPal payments and row-level locking so a slot is never double-booked.",
+      "fa": "نوبت‌دهی چندکسب‌وکاری با تقویم شمسی و پرداخت زرین‌پال؛ قفل سطح رکورد تا یک نوبت هرگز دو بار رزرو نشود."
+    },
+    {
+      "repo": "docubot",
+      "title": "DocuBot",
+      "title_fa": "DocuBot",
+      "tag": "RAG",
+      "tag_fa": "RAG",
+      "stack": "Django · Celery · pgvector",
+      "en": "Upload PDFs, ask questions, get streamed answers whose [n] citations point to the exact page. Hybrid BM25 + pgvector retrieval.",
+      "fa": "PDF بارگذاری کنید، بپرسید و پاسخ جریانی بگیرید که هر ارجاعش به صفحهٔ دقیق می‌رسد. بازیابی ترکیبی BM25 و pgvector."
+    },
+    {
+      "repo": "bank-sms-ir",
+      "title": "bank-sms-ir",
+      "title_fa": "bank-sms-ir",
+      "tag": "LIVE DEMO",
+      "tag_fa": "دموی زنده",
+      "stack": "Python · TypeScript · Kotlin",
+      "en": "Parses Iranian bank SMS into structured transactions: offline, zero dependencies, one spec implemented in Python, TypeScript and Kotlin.",
+      "fa": "پیامک بانک‌های ایران را به تراکنش ساخت‌یافته تبدیل می‌کند؛ آفلاین، بدون وابستگی، با یک مشخصه در Python، TypeScript و Kotlin."
+    },
+    {
+      "repo": "flowforge",
+      "title": "FlowForge",
+      "title_fa": "FlowForge",
+      "tag": "v1.0",
+      "tag_fa": "v1.0",
+      "stack": "Django · RabbitMQ · Redis · Helm",
+      "en": "A distributed workflow engine that makes the hard parts explicit: leases with fencing tokens, a transactional outbox, retries and RBAC.",
+      "fa": "موتور گردش‌کار توزیع‌شده که بخش‌های سخت را آشکار می‌کند: lease با fencing token، outbox تراکنشی، تلاش مجدد و RBAC."
+    },
+    {
+      "repo": "My-Git",
+      "title": "MyGit",
+      "title_fa": "MyGit",
+      "tag": "FROM SCRATCH",
+      "tag_fa": "از صفر",
+      "stack": "C++17 · zero dependencies",
+      "en": "Version control from scratch in dependency-free C++17: hand-written SHA-256, LCS diff and a rename-aware three-way merge.",
+      "fa": "کنترل نسخه از صفر با C++17 بدون وابستگی: SHA-256 دست‌نویس، diff با LCS و ادغام سه‌طرفه با تشخیص تغییر نام."
+    },
+    {
+      "repo": "SecureSync",
+      "title": "SecureSync",
+      "title_fa": "SecureSync",
+      "tag": "34 ADRs",
+      "tag_fa": "۳۴ ADR",
+      "stack": "Python · cryptography · asyncio",
+      "en": "Encrypted peer-to-peer file sync built from scratch: AES-256-GCM, Ed25519 trust-on-first-use and content-defined chunking.",
+      "fa": "همگام‌سازی رمزنگاری‌شدهٔ همتا‌به‌همتا از صفر: AES-256-GCM، احراز Ed25519 و قطعه‌بندی مبتنی بر محتوا."
+    }
+  ]
+}

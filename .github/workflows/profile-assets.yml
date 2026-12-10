@@ -9,6 +9,8 @@ on:
     paths:
       - '.github/workflows/profile-assets.yml'
       - 'scripts/profile_cards.py'
+      - 'profile.json'
+      - 'assets/astronaut.json'
 
 permissions:
   contents: write
@@ -28,8 +30,8 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Render stats and language cards
-        run: python scripts/profile_cards.py --user "${{ github.repository_owner }}" --out dist
+      - name: Render neofetch, project, language and Hafez cards
+        run: python scripts/profile_cards.py --config profile.json --out dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 

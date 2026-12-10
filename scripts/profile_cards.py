@@ -1,11 +1,15 @@
-"""Render self-hosted GitHub profile cards.
+"""Render the self-hosted images used by the GitHub profile README.
 
-The public stats services used by many profile READMEs are often rate-limited
-or offline. This script queries the GitHub GraphQL API with the workflow token
-and writes static SVG cards, so the profile never shows a broken image.
+Public stats services are often rate-limited or offline, so a daily GitHub
+Action runs this script and publishes static SVGs to the `output` branch:
+
+* neofetch.svg              terminal card with ASCII astronaut and live stats
+* card-<repo>-<lang>-<theme>.svg   featured project cards (en/fa, dark/light)
+* languages-<theme>.svg     language mix across original repositories
+* hafez-<theme>.svg         a Hafez couplet of the day (data from the Nasim project)
 
 Usage:
-    GITHUB_TOKEN=... python scripts/profile_cards.py --user Abolfazlrwm --out dist
+    GITHUB_TOKEN=... python scripts/profile_cards.py --config profile.json --out dist
 """
 
 from __future__ import annotations
@@ -15,23 +19,54 @@ import datetime as dt
 import html
 import json
 import os
+import random
 import urllib.request
 from pathlib import Path
 
+ROOT = Path(__file__).resolve().parent.parent
+HAFEZ_URL = "https://raw.githubusercontent.com/Abolfazlrwm/Nasim/main/packages/core/src/nasim/data/hafez.json"
+FALLBACK_COUPLET = ("الا یا ایها الساقی ادر کاسا و ناولها", "که عشق آسان نمود اول ولی افتاد مشکل ها", 1, 1)
+
 # Curated catalogs that bundle third-party code would distort the language mix.
 LANGUAGE_EXCLUDED_REPOS = {"awesome-scripts"}
-# Markup and generated assets say little about the code a person writes.
-LANGUAGE_EXCLUDED = {"HTML", "CSS", "SCSS", "Jupyter Notebook", "Shell", "Dockerfile", "Makefile", "Batchfile", "PowerShell", "Smarty", "Mustache", "Jinja", "Procfile", "CMake", "QMake", "Nix"}
+# Markup, build files and generated assets say little about the code a person writes.
+LANGUAGE_EXCLUDED = {
+    "HTML", "CSS", "SCSS", "Jupyter Notebook", "Shell", "Dockerfile", "Makefile", "Batchfile",
+    "PowerShell", "Smarty", "Mustache", "Jinja", "Procfile", "CMake", "QMake", "Nix", "NSIS",
+    "Inno Setup", "Blade", "HCL", "Go Template",
+}
+
+SANS = "-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"
+MONO = "ui-monospace,'JetBrains Mono','Cascadia Code',SFMono-Regular,Consolas,'Liberation Mono',monospace"
+PERSIAN = "Vazirmatn,'Noto Naskh Arabic','Segoe UI',Tahoma,'Geeza Pro',sans-serif"
+PERSIAN_DIGITS = str.maketrans("0123456789", "۰۱۲۳۴۵۶۷۸۹")
+
+THEMES = {
+    "dark": {
+        "bg_top": "#0d1117", "bg_bottom": "#161b22", "border": "#30363d", "title": "#e6edf3",
+        "text": "#c9d1d9", "muted": "#8b949e", "accent": "#7aa2f7", "accent2": "#bb9af7",
+        "track": "#21262d", "tag_bg": "#1f2a48", "tag_text": "#9ab8ff", "star": "#e3b341",
+    },
+    "light": {
+        "bg_top": "#ffffff", "bg_bottom": "#f6f8fa", "border": "#d0d7de", "title": "#1f2328",
+        "text": "#24292f", "muted": "#57606a", "accent": "#3b5bdb", "accent2": "#8250df",
+        "track": "#eaeef2", "tag_bg": "#e7edff", "tag_text": "#3b5bdb", "star": "#bf8700",
+    },
+}
+
+# 16x16 GitHub Octicons paths (MIT licensed).
+ICON_REPO = "M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"
+ICON_STAR = "M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"
+ICON_FORK = "M5 5.372v.878c0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75v-.878a2.25 2.25 0 1 1 1.5 0v.878a2.25 2.25 0 0 1-2.25 2.25h-1.5v2.128a2.251 2.251 0 1 1-1.5 0V8.5h-1.5A2.25 2.25 0 0 1 3.5 6.25v-.878a2.25 2.25 0 1 1 1.5 0ZM5 3.25a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Zm6.75.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm-3 8.75a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Z"
 
 QUERY = """
 query($login: String!, $cursor: String) {
   user(login: $login) {
-    name
+    createdAt
     followers { totalCount }
     contributionsCollection {
       totalCommitContributions
       totalPullRequestContributions
-      totalIssueContributions
       contributionCalendar {
         totalContributions
         weeks { contributionDays { date contributionCount } }
@@ -43,6 +78,7 @@ query($login: String!, $cursor: String) {
         name
         stargazerCount
         forkCount
+        primaryLanguage { name color }
         languages(first: 12, orderBy: {field: SIZE, direction: DESC}) {
           edges { size node { name color } }
         }
@@ -52,61 +88,32 @@ query($login: String!, $cursor: String) {
 }
 """
 
-THEMES = {
-    "dark": {
-        "bg_top": "#0d1117",
-        "bg_bottom": "#161b22",
-        "border": "#30363d",
-        "title": "#e6edf3",
-        "text": "#c9d1d9",
-        "muted": "#8b949e",
-        "accent": "#7aa2f7",
-        "accent2": "#bb9af7",
-        "track": "#21262d",
-    },
-    "light": {
-        "bg_top": "#ffffff",
-        "bg_bottom": "#f6f8fa",
-        "border": "#d0d7de",
-        "title": "#1f2328",
-        "text": "#24292f",
-        "muted": "#57606a",
-        "accent": "#3b5bdb",
-        "accent2": "#8250df",
-        "track": "#eaeef2",
-    },
-}
 
-FONT = "-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"
-
-ICONS = {
-    # 16x16 GitHub Octicons paths (MIT licensed).
-    "star": "M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z",
-    "commit": "M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z",
-    "pr": "M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354Z",
-    "repo": "M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z",
-    "people": "M2 5.5a3.5 3.5 0 1 1 5.898 2.549 5.508 5.508 0 0 1 3.034 4.084.75.75 0 1 1-1.482.235 4 4 0 0 0-7.9 0 .75.75 0 0 1-1.482-.236A5.507 5.507 0 0 1 3.102 8.05 3.493 3.493 0 0 1 2 5.5ZM11 4a3.001 3.001 0 0 1 2.22 5.018 5.01 5.01 0 0 1 2.56 3.012.749.749 0 0 1-.885.954.752.752 0 0 1-.549-.514 3.507 3.507 0 0 0-2.522-2.372.75.75 0 0 1-.574-.73v-.352a.75.75 0 0 1 .416-.672A1.5 1.5 0 0 0 11 5.5.75.75 0 0 1 11 4Zm-5.5-.5a2 2 0 1 0-.001 3.999A2 2 0 0 0 5.5 3.5Z",
-    "flame": "M9.533.753V.752c.217 2.385 1.463 3.626 2.653 4.81C13.37 6.74 14.498 7.863 14.498 10c0 3.5-3 6-6.5 6S1.5 13.512 1.5 10c0-1.298.536-2.56 1.425-3.286.235-.192.578-.164.778.064.636.727 1.15 1.123 1.534 1.311.255-1.96 1.282-3.5 2.354-4.712C8.682 2.135 9.31 1.43 9.533.753ZM8 14.5c2.761 0 5-1.79 5-4.5 0-1.5-.712-2.239-1.889-3.416-1.002-1.002-2.282-2.282-2.91-4.34-.384.638-.856 1.17-1.307 1.68-1.118 1.264-2.244 2.537-1.889 5.093a.75.75 0 0 1-1.142.731c-.584-.375-1.2-.888-1.818-1.56C3.026 8.55 3 9.274 3 10c0 2.71 2.239 4.5 5 4.5Z",
-}
+def esc(value: object) -> str:
+    return html.escape(str(value), quote=True)
 
 
-def fetch(login: str, token: str) -> dict:
+# --------------------------------------------------------------------------- data
+
+
+def http_json(url: str, payload: dict | None = None, token: str | None = None) -> dict:
+    headers = {"User-Agent": "profile-cards"}
+    data = None
+    if payload is not None:
+        data = json.dumps(payload).encode()
+        headers["Content-Type"] = "application/json"
+    if token:
+        headers["Authorization"] = f"bearer {token}"
+    request = urllib.request.Request(url, data=data, headers=headers)
+    with urllib.request.urlopen(request, timeout=40) as response:
+        return json.load(response)
+
+
+def fetch_user(login: str, token: str) -> dict:
     repos: list[dict] = []
     cursor = None
-    user: dict = {}
     while True:
-        payload = json.dumps({"query": QUERY, "variables": {"login": login, "cursor": cursor}}).encode()
-        request = urllib.request.Request(
-            "https://api.github.com/graphql",
-            data=payload,
-            headers={
-                "Authorization": f"bearer {token}",
-                "Content-Type": "application/json",
-                "User-Agent": "profile-cards",
-            },
-        )
-        with urllib.request.urlopen(request, timeout=30) as response:
-            body = json.load(response)
+        body = http_json("https://api.github.com/graphql", {"query": QUERY, "variables": {"login": login, "cursor": cursor}}, token)
         if body.get("errors"):
             raise RuntimeError(body["errors"])
         user = body["data"]["user"]
@@ -133,11 +140,29 @@ def streaks(days: list[dict], today: dt.date) -> tuple[int, int]:
     return current, longest
 
 
-def summarize(user: dict, login: str) -> dict:
+def uptime(since: dt.date, today: dt.date) -> str:
+    years = today.year - since.year
+    months = today.month - since.month
+    days = today.day - since.day
+    if days < 0:
+        months -= 1
+        previous_month = (today.replace(day=1) - dt.timedelta(days=1))
+        days += previous_month.day
+    if months < 0:
+        years -= 1
+        months += 12
+    parts = []
+    for amount, unit in ((years, "year"), (months, "month"), (days, "day")):
+        if amount:
+            parts.append(f"{amount} {unit}{'s' if amount != 1 else ''}")
+    return ", ".join(parts) or "0 days"
+
+
+def summarize(user: dict, login: str, today: dt.date) -> dict:
     repos = [repo for repo in user["repositories"] if repo["name"].lower() != login.lower()]
     calendar = user["contributionsCollection"]["contributionCalendar"]
     days = [day for week in calendar["weeks"] for day in week["contributionDays"]]
-    current, longest = streaks(days, dt.datetime.now(dt.timezone.utc).date())
+    current, longest = streaks(days, today)
 
     languages: dict[str, dict] = {}
     for repo in repos:
@@ -151,8 +176,8 @@ def summarize(user: dict, login: str) -> dict:
             entry["size"] += edge["size"]
 
     return {
+        "repos": {repo["name"]: repo for repo in repos},
         "stars": sum(repo["stargazerCount"] for repo in repos),
-        "forks": sum(repo["forkCount"] for repo in repos),
         "projects": len(repos),
         "followers": user["followers"]["totalCount"],
         "contributions": calendar["totalContributions"],
@@ -160,13 +185,50 @@ def summarize(user: dict, login: str) -> dict:
         "pull_requests": user["contributionsCollection"]["totalPullRequestContributions"],
         "current_streak": current,
         "longest_streak": longest,
+        "created": dt.datetime.fromisoformat(user["createdAt"].replace("Z", "+00:00")).date(),
         "languages": sorted(languages.items(), key=lambda item: item[1]["size"], reverse=True),
     }
 
 
-def frame(width: int, height: int, theme: dict, title: str, body: str) -> str:
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="{html.escape(title)}">
-  <title>{html.escape(title)}</title>
+def couplet_of_the_day(today: dt.date) -> tuple[str, str, int, int]:
+    try:
+        poems = http_json(HAFEZ_URL)["poems"]
+    except Exception as error:  # network hiccup: keep the card, use a known couplet
+        print(f"Hafez data unavailable ({error}); using the fallback couplet")
+        return FALLBACK_COUPLET
+    rng = random.Random(today.toordinal())
+    candidates = [
+        (first, second, poem["id"], index + 1)
+        for poem in poems
+        for index, (first, second) in enumerate(poem["couplets"])
+        if max(len(first), len(second)) <= 38
+    ]
+    return rng.choice(candidates)
+
+
+# --------------------------------------------------------------------------- svg helpers
+
+
+def wrap(text: str, limit: int, max_lines: int) -> list[str]:
+    words, lines, line = text.split(), [], ""
+    for word in words:
+        candidate = f"{line} {word}".strip()
+        if len(candidate) <= limit:
+            line = candidate
+            continue
+        lines.append(line)
+        line = word
+    if line:
+        lines.append(line)
+    if len(lines) > max_lines:
+        lines = lines[:max_lines]
+        lines[-1] = lines[-1].rstrip(".,;:،") + "…"
+    return lines
+
+
+def themed_frame(width: int, height: int, theme: dict, label: str, body: str, extra_style: str = "") -> str:
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="{esc(label)}">
+  <title>{esc(label)}</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="{theme['bg_top']}"/>
@@ -178,92 +240,276 @@ def frame(width: int, height: int, theme: dict, title: str, body: str) -> str:
     </linearGradient>
   </defs>
   <style>
-    text {{ font-family: {FONT}; }}
-    .title {{ font-size: 17px; font-weight: 600; fill: {theme['title']}; }}
-    .label {{ font-size: 13px; fill: {theme['muted']}; }}
-    .value {{ font-size: 20px; font-weight: 700; fill: {theme['text']}; }}
-    .lang {{ font-size: 12.5px; fill: {theme['text']}; }}
-    .pct {{ font-size: 12px; fill: {theme['muted']}; }}
+    text {{ font-family: {SANS}; }}
+    .title {{ font-size: 17px; font-weight: 700; fill: {theme['title']}; }}
+    .body {{ font-size: 13.5px; fill: {theme['text']}; }}
+    .muted {{ font-size: 12px; fill: {theme['muted']}; }}
     .note {{ font-size: 10.5px; fill: {theme['muted']}; }}
+    .fa {{ font-family: {PERSIAN}; }}
+{extra_style}
   </style>
   <rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="12" fill="url(#bg)" stroke="{theme['border']}"/>
-  <rect x="24" y="46" width="36" height="3" rx="1.5" fill="url(#accent)"/>
-  <text x="24" y="34" class="title">{html.escape(title)}</text>
 {body}
 </svg>
 """
 
 
-def stats_card(data: dict, theme: dict, updated: str) -> str:
-    items = [
-        ("star", "Stars earned", data["stars"]),
-        ("people", "Contributions (12 months)", data["contributions"]),
-        ("commit", "Commits (12 months)", data["commits"]),
-        ("pr", "Pull requests (12 months)", data["pull_requests"]),
-        ("repo", "Original public projects", data["projects"]),
-        ("flame", "Streak: current / longest", f"{data['current_streak']} / {data['longest_streak']} days"),
-    ]
-    cells = []
-    for index, (icon, label, value) in enumerate(items):
-        column, row = index % 2, index // 2
-        x, y = 24 + column * 238, 74 + row * 52
-        value_text = f"{value:,}" if isinstance(value, int) else value
-        cells.append(
-            f'  <g transform="translate({x},{y})">'
-            f'<rect width="34" height="34" rx="9" fill="{theme["track"]}"/>'
-            f'<path transform="translate(9,9)" fill="{theme["accent"]}" d="{ICONS[icon]}"/>'
-            f'<text x="46" y="14" class="label">{html.escape(label)}</text>'
-            f'<text x="46" y="34" class="value">{html.escape(value_text)}</text></g>'
+# --------------------------------------------------------------------------- cards
+
+
+def neofetch_card(config: dict, data: dict, art: dict, today: dt.date) -> str:
+    width = 960
+    char_w, line_h, size = 9.0, 19.0, 15
+    columns = 62
+    info_x = 372
+    top = 78
+
+    top_languages = ", ".join(name for name, _ in data["languages"][:5])
+    replacements = {"{uptime}": uptime(data["created"], today), "{languages}": top_languages}
+
+    def dotted(key: str, value: str, total: int = columns) -> str:
+        dots = max(2, total - len(key) - len(value) - 3)
+        return (
+            f'<tspan class="key">{esc(key)}</tspan><tspan class="dots"> {"." * dots} </tspan>'
+            f'<tspan class="value">{esc(value)}</tspan>'
         )
-    cells.append(f'  <text x="24" y="{238}" class="note">Self-hosted card · updated {updated}</text>')
-    return frame(495, 250, theme, "GitHub activity", "\n".join(cells))
+
+    def stat_pair(left: tuple[str, str], right: tuple[str, str]) -> str:
+        half = 29
+        return dotted(*left, total=half) + '<tspan class="dots"> | </tspan>' + dotted(*right, total=half)
+
+    def rule(label: str) -> str:
+        return f'<tspan class="section">- {esc(label)} </tspan><tspan class="dots">{"—" * (columns - len(label) - 3)}</tspan>'
+
+    lines = [
+        f'<tspan class="handle">{esc(config["handle"])}</tspan>',
+        f'<tspan class="dots">{"—" * columns}</tspan>',
+    ]
+    for key, value in config["info"]:
+        for token, replacement in replacements.items():
+            value = value.replace(token, replacement)
+        lines.append(dotted(key, value))
+    lines.append("")
+    lines.append(rule("Contact"))
+    for key, value in config["contact"]:
+        lines.append(dotted(key, value))
+    lines.append("")
+    lines.append(rule("GitHub Stats"))
+    lines.append(stat_pair(("Repos", str(data["projects"])), ("Stars", f"{data['stars']:,}")))
+    lines.append(stat_pair(("Commits (1y)", f"{data['commits']:,}"), ("Followers", f"{data['followers']:,}")))
+    lines.append(stat_pair(("PRs (1y)", f"{data['pull_requests']:,}"), ("Streak", f"{data['current_streak']} days")))
+
+    info = "\n".join(
+        f'  <text x="{info_x}" y="{top + index * line_h:.1f}" xml:space="preserve">{line}</text>'
+        for index, line in enumerate(lines)
+        if line
+    )
+    last_y = top + (len(lines) - 1) * line_h
+    height = int(last_y + line_h * 2.4)
+
+    art_rows = art["rows"]
+    art_top = top + ((len(lines) - len(art_rows)) * line_h) / 2
+    art_lines = []
+    for y, row in enumerate(art_rows):
+        spans, run_color, run_text = [], None, ""
+        for char, color in row:
+            if color != run_color and run_text:
+                spans.append((run_color, run_text))
+                run_text = ""
+            run_color = color
+            run_text += char
+        spans.append((run_color, run_text))
+        twinkle = ' class="twinkle"'
+        rendered = "".join(
+            f'<tspan fill="{color}"{twinkle if color == "#565f89" and chunk.strip() else ""}>{esc(chunk)}</tspan>'
+            for color, chunk in spans
+        )
+        art_lines.append(f'  <text x="34" y="{art_top + y * line_h:.1f}" xml:space="preserve">{rendered}</text>')
+
+    cursor_x = info_x + 0
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="neofetch-style profile card for Abolfazl Ranjbaran">
+  <title>abolfazl@github — neofetch</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#141a2e"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text {{ font: {size}px {MONO}; fill: #c0caf5; }}
+    .handle {{ fill: #9ece6a; font-weight: 700; }}
+    .key {{ fill: #7aa2f7; }}
+    .dots {{ fill: #3b4261; }}
+    .value {{ fill: #c0caf5; }}
+    .section {{ fill: #bb9af7; font-weight: 700; }}
+    .bar {{ font: 12px {MONO}; fill: #565f89; }}
+    .twinkle {{ animation: twinkle 3s ease-in-out infinite; }}
+    @keyframes twinkle {{ 50% {{ opacity: .25; }} }}
+    .cursor {{ animation: blink 1s steps(1) infinite; }}
+    @keyframes blink {{ 50% {{ opacity: 0; }} }}
+  </style>
+  <rect x="0.75" y="0.75" width="{width - 1.5}" height="{height - 1.5}" rx="14" fill="url(#bg)" stroke="#2a3050" stroke-width="1.5"/>
+  <path d="M1 15 A14 14 0 0 1 15 1 H{width - 15} A14 14 0 0 1 {width - 1} 15 V38 H1 Z" fill="#11162a"/>
+  <line x1="1" y1="38" x2="{width - 1}" y2="38" stroke="#232a45"/>
+  <circle cx="24" cy="20" r="6" fill="#ff5f57"/>
+  <circle cx="44" cy="20" r="6" fill="#febc2e"/>
+  <circle cx="64" cy="20" r="6" fill="#28c840"/>
+  <text x="{width / 2}" y="24" text-anchor="middle" class="bar">abolfazl@github: ~ — neofetch</text>
+{chr(10).join(art_lines)}
+{info}
+  <text x="{info_x}" y="{last_y + line_h * 1.4:.1f}" xml:space="preserve"><tspan class="handle">$</tspan></text>
+  <rect class="cursor" x="{cursor_x + 2 * char_w:.1f}" y="{last_y + line_h * 1.4 - 13:.1f}" width="9" height="16" fill="#9ece6a"/>
+</svg>
+"""
+
+
+def project_card(project: dict, repo: dict | None, theme: dict, lang: str) -> str:
+    width, height = 440, 196
+    persian = lang == "fa"
+    stars = repo["stargazerCount"] if repo else 0
+    forks = repo["forkCount"] if repo else 0
+    language = (repo or {}).get("primaryLanguage") or {"name": "", "color": "#8b949e"}
+    title = project["title_fa"] if persian else project["title"]
+    tag = project["tag_fa"] if persian else project["tag"]
+    description = project["fa"] if persian else project["en"]
+    lines = wrap(description, 60 if persian else 58, 3)[:3]
+
+    tag_width = (len(tag) * (8.5 if persian else 7.2)) + 18
+    if persian:
+        header = (
+            f'  <path transform="translate({width - 40},22) scale(1)" fill="{theme["muted"]}" d="{ICON_REPO}"/>\n'
+            f'  <text x="{width - 48}" y="35" direction="rtl" class="title fa">{esc(title)}</text>\n'
+            f'  <rect x="22" y="20" width="{tag_width:.0f}" height="20" rx="10" fill="{theme["tag_bg"]}"/>\n'
+            f'  <text x="{22 + tag_width / 2:.1f}" y="34" text-anchor="middle" class="tag fa">{esc(tag)}</text>'
+        )
+        body = "\n".join(
+            f'  <text x="{width - 24}" y="{72 + index * 22}" direction="rtl" class="body fa">{esc(line)}</text>'
+            for index, line in enumerate(lines)
+        )
+    else:
+        header = (
+            f'  <path transform="translate(24,22)" fill="{theme["muted"]}" d="{ICON_REPO}"/>\n'
+            f'  <text x="48" y="35" class="title">{esc(title)}</text>\n'
+            f'  <rect x="{width - 22 - tag_width:.1f}" y="20" width="{tag_width:.0f}" height="20" rx="10" fill="{theme["tag_bg"]}"/>\n'
+            f'  <text x="{width - 22 - tag_width / 2:.1f}" y="34" text-anchor="middle" class="tag">{esc(tag)}</text>'
+        )
+        body = "\n".join(
+            f'  <text x="24" y="{72 + index * 21}" class="body">{esc(line)}</text>'
+            for index, line in enumerate(lines)
+        )
+
+    link_hint = "مشاهدهٔ مخزن ←" if persian else "View repository →"
+    stack_line = (
+        f'  <text x="{width - 24}" y="136" text-anchor="end" class="stack" direction="ltr">{esc(project["stack"])}</text>'
+        if persian
+        else f'  <text x="24" y="136" class="stack">{esc(project["stack"])}</text>'
+    )
+    footer = stack_line + "\n" + (
+        f'  <line x1="24" y1="148" x2="{width - 24}" y2="148" stroke="{theme["border"]}"/>\n'
+        f'  <circle cx="30" cy="170" r="6" fill="{language["color"] or theme["muted"]}"/>\n'
+        f'  <text x="42" y="174" class="muted">{esc(language["name"])}</text>\n'
+        f'  <path transform="translate({150},162)" fill="{theme["star"]}" d="{ICON_STAR}"/>\n'
+        f'  <text x="{172}" y="174" class="muted">{stars:,}</text>\n'
+        f'  <path transform="translate({212},162)" fill="{theme["muted"]}" d="{ICON_FORK}"/>\n'
+        f'  <text x="{233}" y="174" class="muted">{forks:,}</text>\n'
+        f'  <text x="{width - 24}" y="174" text-anchor="end" class="muted">{esc(link_hint)}</text>'
+    )
+    style = (
+        f"    .tag {{ font-size: 10.5px; font-weight: 700; letter-spacing: .4px; fill: {theme['tag_text']}; }}\n"
+        f"    .stack {{ font: 600 11.5px {MONO}; fill: {theme['accent']}; }}\n"
+        f"    .fa.body {{ font-size: 14px; }}\n"
+        f"    .fa.tag {{ letter-spacing: 0; font-size: 11px; }}"
+    )
+    label = f"{project['title']} — {project['en']}"
+    return themed_frame(width, height, theme, label, f"{header}\n{body}\n{footer}", style)
 
 
 def languages_card(data: dict, theme: dict, limit: int = 8) -> str:
+    width, height = 495, 250
     top = data["languages"][:limit]
     total = sum(entry["size"] for _, entry in data["languages"]) or 1
-    parts = []
-    x = 24.0
     bar_width = 447.0
-    parts.append(f'  <clipPath id="bar"><rect x="24" y="68" width="{bar_width}" height="10" rx="5"/></clipPath>')
-    parts.append(f'  <rect x="24" y="68" width="{bar_width}" height="10" rx="5" fill="{theme["track"]}"/>')
-    segments = []
-    for name, entry in top:
-        width = bar_width * entry["size"] / total
-        segments.append(f'<rect x="{x:.2f}" y="68" width="{max(width, 0):.2f}" height="10" fill="{entry["color"]}"/>')
-        x += width
+    parts = [
+        '  <text x="24" y="34" class="title">Most used languages</text>',
+        '  <rect x="24" y="46" width="36" height="3" rx="1.5" fill="url(#accent)"/>',
+        f'  <clipPath id="bar"><rect x="24" y="68" width="{bar_width}" height="10" rx="5"/></clipPath>',
+        f'  <rect x="24" y="68" width="{bar_width}" height="10" rx="5" fill="{theme["track"]}"/>',
+    ]
+    x, segments = 24.0, []
+    for _, entry in top:
+        segment = bar_width * entry["size"] / total
+        segments.append(f'<rect x="{x:.2f}" y="68" width="{segment:.2f}" height="10" fill="{entry["color"]}"/>')
+        x += segment
     parts.append('  <g clip-path="url(#bar)">' + "".join(segments) + "</g>")
     for index, (name, entry) in enumerate(top):
         column, row = index % 2, index // 2
         px, py = 24 + column * 238, 112 + row * 30
-        percent = 100 * entry["size"] / total
         parts.append(
-            f'  <g transform="translate({px},{py})">'
-            f'<circle cx="6" cy="-4" r="6" fill="{entry["color"]}"/>'
-            f'<text x="20" y="0" class="lang">{html.escape(name)}</text>'
-            f'<text x="200" y="0" text-anchor="end" class="pct">{percent:.1f}%</text></g>'
+            f'  <g transform="translate({px},{py})"><circle cx="6" cy="-4" r="6" fill="{entry["color"]}"/>'
+            f'<text x="20" y="0" class="body">{esc(name)}</text>'
+            f'<text x="200" y="0" text-anchor="end" class="muted">{100 * entry["size"] / total:.1f}%</text></g>'
         )
-    parts.append('  <text x="24" y="238" class="note">By code size across original repositories (forks and curated catalogs excluded)</text>')
-    return frame(495, 250, theme, "Most used languages", "\n".join(parts))
+    parts.append('  <text x="24" y="236" class="note">By code size across original repositories · forks and curated catalogs excluded</text>')
+    return themed_frame(width, height, theme, "Most used languages", "\n".join(parts))
+
+
+def hafez_card(couplet: tuple[str, str, int, int], theme: dict, today: dt.date) -> str:
+    width, height = 495, 250
+    first, second, ghazal, verse = couplet
+    reference = f"غزل {ghazal} · بیت {verse}".translate(PERSIAN_DIGITS)
+    parts = [
+        '  <text x="24" y="34" class="title">Hafez of the day</text>',
+        f'  <text x="{width - 24}" y="34" direction="rtl" class="title fa">فال حافظ امروز</text>',
+        '  <rect x="24" y="46" width="36" height="3" rx="1.5" fill="url(#accent)"/>',
+        f'  <text x="{width / 2}" y="82" text-anchor="middle" class="quote">❝</text>',
+        f'  <text x="{width / 2}" y="122" text-anchor="middle" direction="rtl" class="verse fa">{esc(first)}</text>',
+        f'  <text x="{width / 2}" y="160" text-anchor="middle" direction="rtl" class="verse fa">{esc(second)}</text>',
+        f'  <text x="{width / 2}" y="194" text-anchor="middle" direction="rtl" class="ref fa">{esc(reference)}</text>',
+        f'  <text x="24" y="236" class="note">A new couplet every day · Divan of Hafez (public domain) via the Nasim project · {today.isoformat()}</text>',
+    ]
+    style = (
+        f"    .verse {{ font-size: 19px; fill: {theme['title']}; }}\n"
+        f"    .ref {{ font-size: 12.5px; fill: {theme['accent']}; }}\n"
+        f"    .quote {{ font-size: 26px; fill: {theme['accent2']}; opacity: .55; font-family: Georgia, serif; }}"
+    )
+    return themed_frame(width, height, theme, f"Hafez of the day: {first} / {second}", "\n".join(parts), style)
+
+
+# --------------------------------------------------------------------------- main
 
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--user", required=True)
+    parser.add_argument("--config", default=str(ROOT / "profile.json"))
+    parser.add_argument("--art", default=str(ROOT / "assets" / "astronaut.json"))
     parser.add_argument("--out", default="dist")
     args = parser.parse_args()
-    token = os.environ["GITHUB_TOKEN"]
 
-    data = summarize(fetch(args.user, token), args.user)
-    updated = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
+    config = json.loads(Path(args.config).read_text(encoding="utf-8"))
+    art = json.loads(Path(args.art).read_text(encoding="utf-8"))
+    today = dt.datetime.now(dt.timezone.utc).date()
+    data = summarize(fetch_user(config["user"], os.environ["GITHUB_TOKEN"]), config["user"], today)
+    couplet = couplet_of_the_day(today)
+
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
-    for name, theme in THEMES.items():
-        (out / f"stats-{name}.svg").write_text(stats_card(data, theme, updated), encoding="utf-8")
-        (out / f"languages-{name}.svg").write_text(languages_card(data, theme), encoding="utf-8")
-    summary = {key: value for key, value in data.items() if key != "languages"}
-    summary["languages"] = [name for name, _ in data["languages"][:8]]
-    print(json.dumps(summary, indent=2))
+    (out / "neofetch.svg").write_text(neofetch_card(config["neofetch"], data, art, today), encoding="utf-8")
+    for theme_name, theme in THEMES.items():
+        (out / f"languages-{theme_name}.svg").write_text(languages_card(data, theme), encoding="utf-8")
+        (out / f"hafez-{theme_name}.svg").write_text(hafez_card(couplet, theme, today), encoding="utf-8")
+        for project in config["featured"]:
+            repo = data["repos"].get(project["repo"])
+            if repo is None:
+                print(f"warning: featured repository {project['repo']} not found")
+            for lang in ("en", "fa"):
+                path = out / f"card-{project['repo']}-{lang}-{theme_name}.svg"
+                path.write_text(project_card(project, repo, theme, lang), encoding="utf-8")
+
+    summary = {key: value for key, value in data.items() if key not in {"languages", "repos", "created"}}
+    summary["languages"] = [name for name, _ in data["languages"][:6]]
+    summary["uptime"] = uptime(data["created"], today)
+    summary["hafez"] = f"ghazal {couplet[2]}, couplet {couplet[3]}"
+    print(json.dumps(summary, indent=2, ensure_ascii=False))
 
 
 if __name__ == "__main__":

@@ -12,151 +12,54 @@
 
 <p><b>English</b> · <a href="./README.fa.md">فارسی</a></p>
 
+<img src="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/neofetch.svg" alt="neofetch-style card: Abolfazl Ranjbaran, Full-stack · AI · DevOps, Isfahan; live GitHub stats" width="100%">
+
 </div>
-
-## 👋 About me
-
-I'm a full-stack, AI and DevOps engineer from Isfahan, studying Computer Science at Isfahan University of Technology. I build software for Persian speakers end to end — Laravel/Vue and Django products, RAG and speech services, and the CI/CD and container stack that keeps them running.
-
-Every repository ships with CI gates, tagged releases and honest documentation — including benchmark numbers that look bad, and design decisions written down as ADRs.
-
-```yaml
-abolfazl:
-  role: Full-stack, AI & DevOps engineer
-  based_in: Isfahan, Iran
-  studies: Computer Science @ Isfahan University of Technology
-  focus: [Persian-language software, RAG & LLM apps, reliable back-ends]
-  building_now: [bank-sms-ir, hesab, ganjeh]
-  ask_me_about: [Laravel + Vue, Django, RAG pipelines, CI/CD & Docker]
-  speaks: [Persian, English]
-  reach_me: abolfazlranjbaran.dev@gmail.com
-```
 
 ## 🧰 Tech stack
 
-<p align="center"><img src="./assets/stack.svg" alt="Python, Django, FastAPI, PHP, Laravel, Vue, TypeScript, Next.js, Go, C++, Qt, Kotlin, PostgreSQL, Redis, RabbitMQ, Docker, Kubernetes, GitHub Actions, Prometheus, Nginx, Linux, SQLite"></p>
+<p align="center"><img src="./assets/stack.svg" alt="Python, Django, FastAPI, PHP, Laravel, Vue, TypeScript, Next.js, Three.js, Go, C++, Qt, Kotlin, Tauri, PostgreSQL, Redis, RabbitMQ, Docker, Kubernetes, GitHub Actions, Prometheus, Nginx, Linux, SQLite" width="92%"></p>
 
 ## 🚀 Featured projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+Each card updates daily with live stars. Click a card for the repository.
 
-### 🎙️ [Sokhan · سخن](https://github.com/Abolfazlrwm/sokhan)
+<p align="center">
+  <a href="https://github.com/Abolfazlrwm/code-city"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/card-code-city-en-light.svg"><img src="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/card-code-city-en-dark.svg" alt="Code City" width="49%"></picture></a>
+  <a href="https://github.com/Abolfazlrwm/sokhan"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/card-sokhan-en-light.svg"><img src="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/card-sokhan-en-dark.svg" alt="Sokhan" width="49%"></picture></a>
+</p>
+<p align="center"><sub>▶ <b>Code City</b>: <a href="https://abolfazlrwm.github.io/code-city/">live site</a> &nbsp;&nbsp;|&nbsp;&nbsp; ▶ <b>Sokhan</b>: <a href="https://huggingface.co/spaces/Abol0pati/sokhan-fa-demo">live demo</a></sub></p>
 
-<a href="https://github.com/Abolfazlrwm/sokhan/stargazers"><img src="https://img.shields.io/github/stars/Abolfazlrwm/sokhan?style=flat-square&logo=github&label=stars&color=e3b341" alt="stars"></a>
+<p align="center">
+  <a href="https://github.com/Abolfazlrwm/Machine-Learning"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/card-Machine-Learning-en-light.svg"><img src="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/card-Machine-Learning-en-dark.svg" alt="Machine Learning" width="49%"></picture></a>
+  <a href="https://github.com/Abolfazlrwm/patrik-vpn"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/card-patrik-vpn-en-light.svg"><img src="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/card-patrik-vpn-en-dark.svg" alt="PATRIK VPN" width="49%"></picture></a>
+</p>
+<p align="center"><sub>▶ <b>Machine Learning</b>: <a href="https://huggingface.co/spaces/Abol0pati/farsi-rag-assistant">RAG demo</a> · <a href="https://huggingface.co/spaces/Abol0pati/tiny-gpt-fa">TinyGPT</a> &nbsp;&nbsp;|&nbsp;&nbsp; ▶ <b>PATRIK VPN</b>: <a href="https://abolfazlrwm.github.io/patrik-vpn/">live demo</a></sub></p>
 
-Persian speech-to-text that runs in the browser — the recording never leaves the device. A self-hosted FastAPI service adds subtitles, a searchable archive, Telegram and MCP integration.
+<p align="center">
+  <a href="https://github.com/Abolfazlrwm/nobat"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/card-nobat-en-light.svg"><img src="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/card-nobat-en-dark.svg" alt="Nobat" width="49%"></picture></a>
+  <a href="https://github.com/Abolfazlrwm/docubot"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/card-docubot-en-light.svg"><img src="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/card-docubot-en-dark.svg" alt="DocuBot" width="49%"></picture></a>
+</p>
+<p align="center"><sub>▶ <b>Nobat</b>: <a href="https://nobat-demo.onrender.com">demo</a> &nbsp;&nbsp;|&nbsp;&nbsp; ▶ <b>DocuBot</b>: <a href="https://abolfazlrwm.github.io/docubot/">docs</a></sub></p>
 
-<sub><b>Stack:</b> Python · FastAPI · Whisper · Docker</sub>
+<p align="center">
+  <a href="https://github.com/Abolfazlrwm/bank-sms-ir"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/card-bank-sms-ir-en-light.svg"><img src="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/card-bank-sms-ir-en-dark.svg" alt="bank-sms-ir" width="49%"></picture></a>
+  <a href="https://github.com/Abolfazlrwm/flowforge"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/card-flowforge-en-light.svg"><img src="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/card-flowforge-en-dark.svg" alt="FlowForge" width="49%"></picture></a>
+</p>
+<p align="center"><sub>▶ <b>bank-sms-ir</b>: <a href="https://abolfazlrwm.github.io/bank-sms-ir/">live demo</a> &nbsp;&nbsp;|&nbsp;&nbsp; ▶ <b>FlowForge</b>: <a href="https://abolfazlrwm.github.io/flowforge/">docs</a></sub></p>
 
-▶ <a href="https://huggingface.co/spaces/Abol0pati/sokhan-fa-demo">Live demo</a>
+<p align="center">
+  <a href="https://github.com/Abolfazlrwm/My-Git"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/card-My-Git-en-light.svg"><img src="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/card-My-Git-en-dark.svg" alt="MyGit" width="49%"></picture></a>
+  <a href="https://github.com/Abolfazlrwm/SecureSync"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/card-SecureSync-en-light.svg"><img src="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/card-SecureSync-en-dark.svg" alt="SecureSync" width="49%"></picture></a>
+</p>
+<p align="center"><sub>▶ <b>MyGit</b>: <a href="https://github.com/Abolfazlrwm/My-Git/releases/latest">releases</a> &nbsp;&nbsp;|&nbsp;&nbsp; ▶ <b>SecureSync</b>: <a href="https://securesync-zeta.vercel.app">docs & demo</a></sub></p>
 
-</td>
-<td width="50%" valign="top">
+## 🛠️ Building right now
 
-### 🧠 [Machine Learning](https://github.com/Abolfazlrwm/Machine-Learning)
-
-<a href="https://github.com/Abolfazlrwm/Machine-Learning/stargazers"><img src="https://img.shields.io/github/stars/Abolfazlrwm/Machine-Learning?style=flat-square&logo=github&label=stars&color=e3b341" alt="stars"></a>
-
-A Persian RAG assistant with numbered citations, and TinyGPT — a transformer on an autograd engine written from scratch in NumPy, running in the browser.
-
-<sub><b>Stack:</b> NumPy · scikit-learn · FastAPI · Pyodide</sub>
-
-▶ <a href="https://huggingface.co/spaces/Abol0pati/farsi-rag-assistant">RAG demo</a> · <a href="https://huggingface.co/spaces/Abol0pati/tiny-gpt-fa">TinyGPT demo</a> · <a href="https://abolfazlrwm.github.io/Machine-Learning/">Docs</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 💳 [bank-sms-ir](https://github.com/Abolfazlrwm/bank-sms-ir)
-
-<a href="https://github.com/Abolfazlrwm/bank-sms-ir/stargazers"><img src="https://img.shields.io/github/stars/Abolfazlrwm/bank-sms-ir?style=flat-square&logo=github&label=stars&color=e3b341" alt="stars"></a>
-
-Parses Iranian bank SMS into structured transactions — offline, zero dependencies, with Python, TypeScript and Kotlin implementations tested against one golden corpus.
-
-<sub><b>Stack:</b> Python · TypeScript · Kotlin</sub>
-
-▶ <a href="https://abolfazlrwm.github.io/bank-sms-ir/">Live demo</a>
-
-</td>
-<td width="50%" valign="top">
-
-### 🗓️ [Nobat · نوبت](https://github.com/Abolfazlrwm/nobat)
-
-<a href="https://github.com/Abolfazlrwm/nobat/stargazers"><img src="https://img.shields.io/github/stars/Abolfazlrwm/nobat?style=flat-square&logo=github&label=stars&color=e3b341" alt="stars"></a>
-
-Multi-tenant booking platform for Persian businesses: Jalali calendar, ZarinPal payments, and row-level locking so two customers can never book the same slot.
-
-<sub><b>Stack:</b> Laravel 12 · Vue 3 · MySQL/SQLite</sub>
-
-▶ <a href="https://nobat-demo.onrender.com">Demo</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📚 [DocuBot](https://github.com/Abolfazlrwm/docubot)
-
-<a href="https://github.com/Abolfazlrwm/docubot/stargazers"><img src="https://img.shields.io/github/stars/Abolfazlrwm/docubot?style=flat-square&logo=github&label=stars&color=e3b341" alt="stars"></a>
-
-RAG knowledge-base backend: upload PDFs, ask questions, get streamed answers whose [n] citations point to the exact document and page. Hybrid BM25 + pgvector retrieval with RRF.
-
-<sub><b>Stack:</b> Django · Celery · PostgreSQL/pgvector · SSE</sub>
-
-▶ <a href="https://abolfazlrwm.github.io/docubot/">Docs</a> · <a href="https://github.com/Abolfazlrwm/stacksmith">Deploy kit</a>
-
-</td>
-<td width="50%" valign="top">
-
-### ⚙️ [FlowForge](https://github.com/Abolfazlrwm/flowforge)
-
-<a href="https://github.com/Abolfazlrwm/flowforge/stargazers"><img src="https://img.shields.io/github/stars/Abolfazlrwm/flowforge?style=flat-square&logo=github&label=stars&color=e3b341" alt="stars"></a>
-
-Distributed workflow engine for DAG jobs that makes the hard parts explicit: leases with fencing tokens, a transactional outbox, retries and RBAC — shipped with Helm charts.
-
-<sub><b>Stack:</b> Django · PostgreSQL · RabbitMQ · Redis · Helm</sub>
-
-▶ <a href="https://abolfazlrwm.github.io/flowforge/">Docs</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🌿 [MyGit](https://github.com/Abolfazlrwm/My-Git)
-
-<a href="https://github.com/Abolfazlrwm/My-Git/stargazers"><img src="https://img.shields.io/github/stars/Abolfazlrwm/My-Git?style=flat-square&logo=github&label=stars&color=e3b341" alt="stars"></a>
-
-Version control from scratch in dependency-free C++17: hand-written SHA-256, LCS diff, rename-aware three-way merge, branches, stash and cherry-pick.
-
-<sub><b>Stack:</b> C++17 · zero dependencies</sub>
-
-▶ <a href="https://github.com/Abolfazlrwm/My-Git/releases/latest">Releases</a>
-
-</td>
-<td width="50%" valign="top">
-
-### 🔐 [SecureSync](https://github.com/Abolfazlrwm/SecureSync)
-
-<a href="https://github.com/Abolfazlrwm/SecureSync/stargazers"><img src="https://img.shields.io/github/stars/Abolfazlrwm/SecureSync?style=flat-square&logo=github&label=stars&color=e3b341" alt="stars"></a>
-
-Encrypted peer-to-peer file sync built from scratch: AES-256-GCM, Ed25519 trust-on-first-use, delta sync with content-defined chunking, documented in 34 ADRs.
-
-<sub><b>Stack:</b> Python · cryptography · asyncio</sub>
-
-▶ <a href="https://securesync-zeta.vercel.app">Docs & demo</a>
-
-</td>
-</tr>
-</table>
-
-## 🚧 Currently building
-
-- **[Hesab · حساب](https://github.com/Abolfazlrwm/hesab)** — Offline Android expense tracker that reads Iranian bank SMS — no INTERNET permission, Jalali calendar, encrypted backups. <sub>`Kotlin · Jetpack Compose`</sub>
-- **[Ganjeh · گنجه](https://github.com/Abolfazlrwm/ganjeh)** — A Persian-first second brain for Telegram and Bale: save anything, search it in Farsi, ask your archive with citations. <sub>`Python`</sub>
+- **[patriki](https://github.com/Abolfazlrwm/patriki)** `MVP 0.2.0` — Cross-platform social gaming platform: 15 games with AI opponents, online, LAN and offline play, in Persian and English. <sub>TypeScript · Tauri</sub>
+- **[Hesab · حساب](https://github.com/Abolfazlrwm/hesab)** `WIP` — Offline Android expense tracker that reads Iranian bank SMS: no INTERNET permission, Jalali calendar, encrypted backups. <sub>Kotlin · Compose</sub>
+- **[Ganjeh · گنجه](https://github.com/Abolfazlrwm/ganjeh)** `WIP` — A Persian-first second brain for Telegram and Bale: save anything, search it in Farsi, ask your archive with citations. <sub>Python</sub>
+- 🦀 **Rust** — next language on my list; the first project is on the way.
 
 ## 📂 More projects
 
@@ -182,11 +85,12 @@ Encrypted peer-to-peer file sync built from scratch: AES-256-GCM, Ed25519 trust-
 </details>
 
 <details>
-<summary><b>🛠️ Infrastructure & distributed systems</b> (3)</summary>
+<summary><b>🛠️ Infrastructure, networking & distributed systems</b> (4)</summary>
 
 - **[stacksmith](https://github.com/Abolfazlrwm/stacksmith)** — Production deploy kit for DocuBot on one VPS — blue-green releases, observability, restore drills, SBOM + cosign.
 - **[rategate](https://github.com/Abolfazlrwm/rategate)** — Distributed rate limiter in Go — token bucket, sliding window, AIMD; Redis Lua; gRPC + REST.
 - **[netscope](https://github.com/Abolfazlrwm/netscope)** — Evidence-based network diagnostics — ICMP/DNS/TCP/TLS probes with honest verdicts.
+- **[ProxyHunter](https://github.com/Abolfazlrwm/ProxyHunter)** — Aggregates public proxy configs, proves them with real protocol handshakes and publishes only verified results, every few hours via GitHub Actions.
 
 </details>
 
@@ -208,22 +112,22 @@ Encrypted peer-to-peer file sync built from scratch: AES-256-GCM, Ed25519 trust-
 
 </details>
 
-## 📊 GitHub stats
+## 📊 Languages & a daily couplet
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/stats-light.svg"><img src="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/stats-dark.svg" alt="GitHub activity" width="49%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/languages-light.svg"><img src="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/languages-dark.svg" alt="Most used languages" width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/languages-light.svg"><img src="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/languages-dark.svg" alt="Most used languages" width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/hafez-light.svg"><img src="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/hafez-dark.svg" alt="Hafez of the day — a new couplet every day" width="49%"></picture>
 </p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/github-contribution-grid-snake-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/github-contribution-grid-snake.svg"><img src="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/github-contribution-grid-snake-dark.svg" alt="Snake eating my contribution graph"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/github-contribution-grid-snake.svg"><img src="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/github-contribution-grid-snake-dark.svg" alt="Snake eating my contribution graph" width="100%"></picture></p>
 
 ## 🤝 Let’s connect
 
-Happy to talk about collaboration and interesting problems — especially Persian-language products, RAG systems and back-end infrastructure.
+Happy to talk about collaboration and interesting problems, especially Persian-language products, RAG systems and back-end infrastructure.
 
 - 📧 **Email:** [abolfazlranjbaran.dev@gmail.com](mailto:abolfazlranjbaran.dev@gmail.com)
 - 💬 **Telegram:** [@Abolfazl_rwm](https://t.me/Abolfazl_rwm)
 - 💼 **LinkedIn:** [Abolfazl Ranjbaran](https://www.linkedin.com/in/abolfazl-ranjbaran-8307b1353/)
 - 🤗 **Hugging Face:** [Abol0pati](https://huggingface.co/Abol0pati) — live demos
 
-<p align="center"><sub>Stats cards are generated daily by a GitHub Action in this repository — no third-party stats service.</sub></p>
+<p align="center"><sub>The terminal card, project cards, stats and the daily Hafez couplet are rendered by a GitHub Action in this repository. No third-party stats service.</sub></p>
