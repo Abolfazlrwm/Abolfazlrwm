@@ -458,21 +458,26 @@ def hafez_card(couplet: tuple[str, str, int, int], theme: dict, today: dt.date) 
     first, second, ghazal, verse = couplet
     reference = f"غزل {ghazal} · بیت {verse}".translate(PERSIAN_DIGITS)
     parts = [
-        '  <text x="24" y="34" class="title">Hafez of the day</text>',
-        f'  <text x="{width - 24}" y="34" direction="rtl" class="title fa">فال حافظ امروز</text>',
-        '  <rect x="24" y="46" width="36" height="3" rx="1.5" fill="url(#accent)"/>',
-        f'  <text x="{width / 2}" y="82" text-anchor="middle" class="quote">❝</text>',
-        f'  <text x="{width / 2}" y="122" text-anchor="middle" direction="rtl" class="verse fa">{esc(first)}</text>',
-        f'  <text x="{width / 2}" y="160" text-anchor="middle" direction="rtl" class="verse fa">{esc(second)}</text>',
-        f'  <text x="{width / 2}" y="194" text-anchor="middle" direction="rtl" class="ref fa">{esc(reference)}</text>',
-        f'  <text x="24" y="236" class="note">A new couplet every day · Divan of Hafez (public domain) via the Nasim project · {today.isoformat()}</text>',
+        f'  <path transform="translate(24,19) scale(.8125)" fill="{theme["muted"]}" d="{ICON_REPO}"/>',
+        '  <text x="42" y="31" class="eyebrow">Abolfazlrwm / <tspan class="eyebrow-strong">Nasim</tspan></text>',
+        f'  <text x="{width - 24}" y="31" text-anchor="end" class="eyebrow">poetry module</text>',
+        '  <text x="24" y="60" class="title">Hafez, couplet of the day</text>',
+        f'  <text x="{width - 24}" y="60" direction="rtl" class="title fa">فال روز</text>',
+        f'  <line x1="24" y1="76" x2="{width - 24}" y2="76" stroke="{theme["border"]}"/>',
+        f'  <text x="{width / 2}" y="118" text-anchor="middle" direction="rtl" class="verse fa">{esc(first)}</text>',
+        f'  <text x="{width / 2}" y="154" text-anchor="middle" direction="rtl" class="verse fa">{esc(second)}</text>',
+        f'  <text x="{width / 2}" y="186" text-anchor="middle" direction="rtl" class="ref fa">{esc(reference)}</text>',
+        f'  <line x1="24" y1="210" x2="{width - 24}" y2="210" stroke="{theme["border"]}"/>',
+        '  <text x="24" y="232" class="note">Offline Hafez dataset in Nasim: 495 ghazals, 4,192 couplets</text>',
+        f'  <text x="{width - 24}" y="232" text-anchor="end" class="note">public domain text</text>',
     ]
     style = (
+        f"    .eyebrow {{ font: 12px {MONO}; fill: {theme['muted']}; }}\n"
+        f"    .eyebrow-strong {{ fill: {theme['accent']}; font-weight: 700; }}\n"
         f"    .verse {{ font-size: 19px; fill: {theme['title']}; }}\n"
-        f"    .ref {{ font-size: 12.5px; fill: {theme['accent']}; }}\n"
-        f"    .quote {{ font-size: 26px; fill: {theme['accent2']}; opacity: .55; font-family: Georgia, serif; }}"
+        f"    .ref {{ font-size: 12.5px; fill: {theme['muted']}; }}"
     )
-    return themed_frame(width, height, theme, f"Hafez of the day: {first} / {second}", "\n".join(parts), style)
+    return themed_frame(width, height, theme, f"Hafez couplet of the day from the Nasim project: {first} / {second}", "\n".join(parts), style)
 
 
 # --------------------------------------------------------------------------- main
