@@ -32,6 +32,13 @@ abolfazl:
   reach_me: abolfazlranjbaran.dev@gmail.com
 ```
 
+## Selected open-source contributions
+
+- **GenOffice · DOCX tracked changes.** Fixed revision handling so a deleted hyperlink can be accepted or rejected without hiding other edits in the same paragraph. [Merged PR #3013](https://github.com/genspark-ai/genoffice/pull/3013)
+- **Roomy · Windows disk cleaner (C#/.NET).** Added tests that pin down what a cleanup deletes: the minimum file age, removal of emptied folders, and the freed and skipped totals shown afterwards. [Merged PR #22](https://github.com/krezio/roomy/pull/22)
+- **CodeTree · Developer tooling.** Added an interactive repository report that exports from the CLI or GUI as a single HTML file and opens offline. [Merged PR #2](https://github.com/rezamardani01/codetree/pull/2)
+- **Macron-Agent · AI agent desktop and terminal UI (Go/TypeScript).** Fixed home-directory labels so a sibling directory is no longer shown under `~`, and kept the agent's internal work notes out of displayed replies when those notes contain code. Both changes include regression tests. [Merged PR #15](https://github.com/Metixpro/Macron-Agent/pull/15) · [Merged PR #16](https://github.com/Metixpro/Macron-Agent/pull/16)
+
 ## 🧰 Tech stack
 
 <p align="center"><img src="./assets/stack.svg" alt="Python, Django, FastAPI, PHP, Laravel, Vue, TypeScript, Next.js, Go, C++, Qt, Kotlin, PostgreSQL, Redis, RabbitMQ, Docker, Kubernetes, GitHub Actions, Prometheus, Nginx, Linux, SQLite"></p>
