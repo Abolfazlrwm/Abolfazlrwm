@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="250" viewBox="0 0 495 250" role="img" aria-label="Hafez couplet of the day from the Nasim project: حافظا گر نروی از در او هم روزی / گذری بر سرت از گوشه کناری بکند">
+  <title>Hafez couplet of the day from the Nasim project: حافظا گر نروی از در او هم روزی / گذری بر سرت از گوشه کناری بکند</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f6f8fa"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3b5bdb"/>
+      <stop offset="1" stop-color="#8250df"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; }
+    .title { font-size: 17px; font-weight: 700; fill: #1f2328; }
+    .body { font-size: 13.5px; fill: #24292f; }
+    .muted { font-size: 12px; fill: #57606a; }
+    .note { font-size: 10.5px; fill: #57606a; }
+    .fa { font-family: Vazirmatn,'Noto Naskh Arabic','Segoe UI',Tahoma,'Geeza Pro',sans-serif; }
+    .eyebrow { font: 12px ui-monospace,'JetBrains Mono','Cascadia Code',SFMono-Regular,Consolas,'Liberation Mono',monospace; fill: #57606a; }
+    .eyebrow-strong { fill: #3b5bdb; font-weight: 700; }
+    .verse { font-size: 19px; fill: #1f2328; }
+    .ref { font-size: 12.5px; fill: #57606a; }
+  </style>
+  <rect x="0.5" y="0.5" width="494" height="249" rx="12" fill="url(#bg)" stroke="#d0d7de"/>
+  <path transform="translate(24,19) scale(.8125)" fill="#57606a" d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"/>
+  <text x="42" y="31" class="eyebrow">Abolfazlrwm / <tspan class="eyebrow-strong">Nasim</tspan></text>
+  <text x="471" y="31" text-anchor="end" class="eyebrow">poetry module</text>
+  <text x="24" y="60" class="title">Hafez, couplet of the day</text>
+  <text x="471" y="60" direction="rtl" class="title fa">فال روز</text>
+  <line x1="24" y1="76" x2="471" y2="76" stroke="#d0d7de"/>
+  <text x="247.5" y="118" text-anchor="middle" direction="rtl" class="verse fa">حافظا گر نروی از در او هم روزی</text>
+  <text x="247.5" y="154" text-anchor="middle" direction="rtl" class="verse fa">گذری بر سرت از گوشه کناری بکند</text>
+  <text x="247.5" y="186" text-anchor="middle" direction="rtl" class="ref fa">غزل ۱۸۹ · بیت ۹</text>
+  <line x1="24" y1="210" x2="471" y2="210" stroke="#d0d7de"/>
+  <text x="24" y="232" class="note">Offline Hafez dataset in Nasim: 495 ghazals, 4,192 couplets</text>
+  <text x="471" y="232" text-anchor="end" class="note">public domain text</text>
+</svg>
