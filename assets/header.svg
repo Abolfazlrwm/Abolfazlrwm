@@ -50,27 +50,31 @@
 
   <text x="50" y="181" class="prompt">$ building</text>
     <clipPath id="type0"><rect x="170" y="160" height="30" width="0">
-      <animate attributeName="width" dur="20s" repeatCount="indefinite" keyTimes="0.0000;0.0800;0.1775;0.1875;1.0000" values="0;491;491;0;0"/>
+      <animate attributeName="width" dur="24s" repeatCount="indefinite" keyTimes="0.0000;0.0667;0.1479;0.1562;1.0000" values="0;308;308;0;0"/>
     </rect></clipPath>
-    <text x="170" y="181" clip-path="url(#type0)" class="typed">Persian speech-to-text that runs in your browser</text>
+    <text x="170" y="181" clip-path="url(#type0)" class="typed">3D cities from any GitHub repo</text>
     <clipPath id="type1"><rect x="170" y="160" height="30" width="0">
-      <animate attributeName="width" dur="20s" repeatCount="indefinite" keyTimes="0.0000;0.2000;0.2800;0.3775;0.3875;1.0000" values="0;0;359;359;0;0"/>
+      <animate attributeName="width" dur="24s" repeatCount="indefinite" keyTimes="0.0000;0.1667;0.2333;0.3146;0.3229;1.0000" values="0;0;380;380;0;0"/>
     </rect></clipPath>
-    <text x="170" y="181" clip-path="url(#type1)" class="typed">RAG systems that cite their sources</text>
+    <text x="170" y="181" clip-path="url(#type1)" class="typed">Persian speech-to-text in the browser</text>
     <clipPath id="type2"><rect x="170" y="160" height="30" width="0">
-      <animate attributeName="width" dur="20s" repeatCount="indefinite" keyTimes="0.0000;0.4000;0.4800;0.5775;0.5875;1.0000" values="0;0;319;319;0;0"/>
+      <animate attributeName="width" dur="24s" repeatCount="indefinite" keyTimes="0.0000;0.3333;0.4000;0.4813;0.4896;1.0000" values="0;0;359;359;0;0"/>
     </rect></clipPath>
-    <text x="170" y="181" clip-path="url(#type2)" class="typed">Laravel + Vue booking platforms</text>
+    <text x="170" y="181" clip-path="url(#type2)" class="typed">RAG systems that cite their sources</text>
     <clipPath id="type3"><rect x="170" y="160" height="30" width="0">
-      <animate attributeName="width" dur="20s" repeatCount="indefinite" keyTimes="0.0000;0.6000;0.6800;0.7775;0.7875;1.0000" values="0;0;390;390;0;0"/>
+      <animate attributeName="width" dur="24s" repeatCount="indefinite" keyTimes="0.0000;0.5000;0.5667;0.6479;0.6562;1.0000" values="0;0;258;258;0;0"/>
     </rect></clipPath>
-    <text x="170" y="181" clip-path="url(#type3)" class="typed">distributed workflow engines in Django</text>
+    <text x="170" y="181" clip-path="url(#type3)" class="typed">honest WireGuard VPN apps</text>
     <clipPath id="type4"><rect x="170" y="160" height="30" width="0">
-      <animate attributeName="width" dur="20s" repeatCount="indefinite" keyTimes="0.0000;0.8000;0.8800;0.9775;0.9875;1.0000" values="0;0;349;349;0;0"/>
+      <animate attributeName="width" dur="24s" repeatCount="indefinite" keyTimes="0.0000;0.6667;0.7333;0.8146;0.8229;1.0000" values="0;0;319;319;0;0"/>
     </rect></clipPath>
-    <text x="170" y="181" clip-path="url(#type4)" class="typed">offline tools for Iranian bank SMS</text>
+    <text x="170" y="181" clip-path="url(#type4)" class="typed">Laravel + Vue booking platforms</text>
+    <clipPath id="type5"><rect x="170" y="160" height="30" width="0">
+      <animate attributeName="width" dur="24s" repeatCount="indefinite" keyTimes="0.0000;0.8333;0.9000;0.9812;0.9896;1.0000" values="0;0;227;227;0;0"/>
+    </rect></clipPath>
+    <text x="170" y="181" clip-path="url(#type5)" class="typed">next up: learning Rust</text>
   <rect x="170" y="166" width="9" height="19" rx="1" fill="#e0af68">
-    <animate attributeName="x" dur="20s" repeatCount="indefinite" keyTimes="0.0000;0.0800;0.1775;0.1875;0.2000;0.2800;0.3775;0.3875;0.4000;0.4800;0.5775;0.5875;0.6000;0.6800;0.7775;0.7875;0.8000;0.8800;0.9775;0.9875;1.0000" values="170;661;661;170;170;529;529;170;170;489;489;170;170;560;560;170;170;519;519;170;170"/>
+    <animate attributeName="x" dur="24s" repeatCount="indefinite" keyTimes="0.0000;0.0667;0.1479;0.1562;0.1667;0.2333;0.3146;0.3229;0.3333;0.4000;0.4813;0.4896;0.5000;0.5667;0.6479;0.6562;0.6667;0.7333;0.8146;0.8229;0.8333;0.9000;0.9812;0.9896;1.0000" values="170;478;478;170;170;550;550;170;170;529;529;170;170;428;428;170;170;489;489;170;170;397;397;170;170"/>
     <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="0.9s" repeatCount="indefinite"/>
   </rect>
   <g transform="translate(50,212)">
