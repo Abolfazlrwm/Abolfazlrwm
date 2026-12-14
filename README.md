@@ -15,6 +15,34 @@
 
 </div>
 
+## Open-source contributions
+
+**[51 merged pull requests](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3AAbolfazlrwm+-user%3AAbolfazlrwm&type=pullrequests) across 13 public projects** · <sub>As of 14 Dec 2026</sub>
+
+| Project | Merged PRs | Selected contribution |
+| :--- | :---: | :--- |
+| [ZentraDeck](https://github.com/CyberRhythm/ZentraDeck/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 15 | Fixed a bug that hid saved names for built-in snippets. [#17](https://github.com/CyberRhythm/ZentraDeck/pull/17) |
+| [Linger](https://github.com/simplexai-labs/linger/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 7 | Prevented concurrent jobs from saving the same draft twice. [#854](https://github.com/simplexai-labs/linger/pull/854) |
+| [Cowrie](https://github.com/cowrie/cowrie/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 6 | Fixed a Windows path issue that caused nested files to be skipped. [#40850](https://github.com/cowrie/cowrie/pull/40850) |
+| [Crude](https://github.com/opencrude/crude/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 6 | Kept UTF-8 characters intact when shortening event labels. [#5](https://github.com/opencrude/crude/pull/5) |
+| [Roomy](https://github.com/krezio/roomy/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 4 | Added tests for file age checks and space reclaimed during disk cleanup. [#22](https://github.com/krezio/roomy/pull/22) |
+| [GenOffice](https://github.com/genspark-ai/genoffice/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 3 | Kept tracked edits visible after a link was deleted in a Word paragraph. [#3013](https://github.com/genspark-ai/genoffice/pull/3013) |
+| [CodeTree](https://github.com/rezamardani01/codetree/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 3 | Added interactive offline HTML reports to the CLI and desktop app. [#2](https://github.com/rezamardani01/codetree/pull/2) |
+
+<details>
+<summary>6 more projects</summary>
+
+| Project | Merged PRs | Selected contribution |
+| :--- | :---: | :--- |
+| [Macron-Agent](https://github.com/Metixpro/Macron-Agent/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 2 | Fixed path labels that placed unrelated folders under the home directory. [#15](https://github.com/Metixpro/Macron-Agent/pull/15) |
+| [Station](https://github.com/Yakumy/Station/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 1 | Preserved approved keyboard shortcut replacements when settings reload. [#32](https://github.com/Yakumy/Station/pull/32) |
+| [herdr-redline](https://github.com/iampedii/herdr-redline/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 1 | Restored syntax highlighting after a block comment on the same line. [#7](https://github.com/iampedii/herdr-redline/pull/7) |
+| [iran-bourse-mcp](https://github.com/msmahdinejad/iran-bourse-mcp/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 1 | Rejected malformed trade times instead of silently shortening them. [#26](https://github.com/msmahdinejad/iran-bourse-mcp/pull/26) |
+| [work-buddy-rtl](https://github.com/MohammadMehdiSadeghi/work-buddy-rtl/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 1 | Stopped leading digits and punctuation from setting text direction. [#1](https://github.com/MohammadMehdiSadeghi/work-buddy-rtl/pull/1) |
+| [Terbian](https://github.com/deepcodecreate/Terbian-Debian-For-Android/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 1 | Translated the Android interface into Persian. [#1](https://github.com/deepcodecreate/Terbian-Debian-For-Android/pull/1) |
+
+</details>
+
 ## Selected work
 
 <p align="center">

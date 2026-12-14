@@ -17,6 +17,34 @@
 
 <div dir="rtl">
 
+## مشارکت در پروژه‌های متن‌باز
+
+**[۵۱ پول‌ریکوئست ادغام‌شده](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3AAbolfazlrwm+-user%3AAbolfazlrwm&type=pullrequests) در ۱۳ پروژهٔ عمومی** · <sub>تا ۱۴ دسامبر ۲۰۲۶</sub>
+
+| پروژه | تعداد ادغام‌ها | نمونهٔ مشارکت |
+| ---: | :---: | ---: |
+| [ZentraDeck](https://github.com/CyberRhythm/ZentraDeck/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۱۵ | نمایش نام جدید قطعه‌کدهای پیش‌فرض را پس از تغییر نام اصلاح کردم. [درخواست ۱۷](https://github.com/CyberRhythm/ZentraDeck/pull/17) |
+| [Linger](https://github.com/simplexai-labs/linger/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۷ | جلوی ذخیرهٔ تکراری پیش‌نویس را هنگام اجرای هم‌زمان دو کار گرفتم. [درخواست ۸۵۴](https://github.com/simplexai-labs/linger/pull/854) |
+| [Cowrie](https://github.com/cowrie/cowrie/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۶ | مشکل مسیرها در ویندوز را برطرف کردم تا فایل‌های زیرپوشه‌ها جا نمانند. [درخواست ۴۰۸۵۰](https://github.com/cowrie/cowrie/pull/40850) |
+| [Crude](https://github.com/opencrude/crude/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۶ | کوتاه‌سازی برچسب رویدادها را اصلاح کردم تا نویسه‌های چندبایتی ناقص نشوند. [درخواست ۵](https://github.com/opencrude/crude/pull/5) |
+| [Roomy](https://github.com/krezio/roomy/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۴ | برای بررسی سن فایل و محاسبهٔ فضای آزادشده پس از پاک‌سازی تست نوشتم. [درخواست ۲۲](https://github.com/krezio/roomy/pull/22) |
+| [GenOffice](https://github.com/genspark-ai/genoffice/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۳ | مشکل ناپدید شدن سایر ویرایش‌ها پس از حذف پیوند در یک پاراگراف ورد را رفع کردم. [درخواست ۳۰۱۳](https://github.com/genspark-ai/genoffice/pull/3013) |
+| [CodeTree](https://github.com/rezamardani01/codetree/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۳ | خروجی تعاملی و آفلاین HTML را به خط فرمان و برنامهٔ دسکتاپ اضافه کردم. [درخواست ۲](https://github.com/rezamardani01/codetree/pull/2) |
+
+<details>
+<summary>۶ پروژهٔ دیگر</summary>
+
+| پروژه | تعداد ادغام‌ها | نمونهٔ مشارکت |
+| ---: | :---: | ---: |
+| [Macron-Agent](https://github.com/Metixpro/Macron-Agent/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۲ | نمایش مسیرها را اصلاح کردم تا پوشه‌های دیگر به‌اشتباه زیرپوشهٔ خانه نشان داده نشوند. [درخواست ۱۵](https://github.com/Metixpro/Macron-Agent/pull/15) |
+| [Station](https://github.com/Yakumy/Station/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۱ | تنظیمات تأییدشدهٔ میان‌برهای صفحه‌کلید را پس از بارگذاری مجدد حفظ کردم. [درخواست ۳۲](https://github.com/Yakumy/Station/pull/32) |
+| [herdr-redline](https://github.com/iampedii/herdr-redline/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۱ | رنگ‌بندی کد پس از پایان کامنت بلوکی در همان خط را اصلاح کردم. [درخواست ۷](https://github.com/iampedii/herdr-redline/pull/7) |
+| [iran-bourse-mcp](https://github.com/msmahdinejad/iran-bourse-mcp/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۱ | اعتبارسنجی زمان معامله را اصلاح کردم تا ورودی نامعتبر پذیرفته نشود. [درخواست ۲۶](https://github.com/msmahdinejad/iran-bourse-mcp/pull/26) |
+| [work-buddy-rtl](https://github.com/MohammadMehdiSadeghi/work-buddy-rtl/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۱ | اثر اعداد و علائم ابتدای متن را بر تشخیص جهت نوشتار برطرف کردم. [درخواست ۱](https://github.com/MohammadMehdiSadeghi/work-buddy-rtl/pull/1) |
+| [Terbian](https://github.com/deepcodecreate/Terbian-Debian-For-Android/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۱ | رابط کاربری اندروید را به فارسی ترجمه کردم. [درخواست ۱](https://github.com/deepcodecreate/Terbian-Debian-For-Android/pull/1) |
+
+</details>
+
 ## نمونه‌کارهای منتخب
 
 </div>
