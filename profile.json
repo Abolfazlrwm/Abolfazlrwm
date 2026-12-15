@@ -6,11 +6,11 @@
       ["OS", "Isfahan, Iran"],
       ["Uptime", "{uptime}"],
       ["Host", "Isfahan University of Technology"],
-      ["Kernel", "Full-stack · AI · DevOps"],
-      ["Shell", "Laravel/Vue · Django/FastAPI"],
+      ["Kernel", "Backend · Applied AI"],
+      ["Shell", "Django/FastAPI · Laravel/Vue"],
       ["Languages.Code", "{languages}"],
       ["Languages.Human", "Persian, English"],
-      ["Now.Building", "patriki · patrik-vpn · hesab"],
+      ["Now.Building", "patriki · hesab · ganjeh"],
       ["Now.Learning", "Rust"]
     ],
     "contact": [
@@ -22,6 +22,46 @@
   },
   "featured": [
     {
+      "repo": "sokhan",
+      "title": "Sokhan",
+      "title_fa": "سخن · Sokhan",
+      "tag": "LIVE DEMO",
+      "tag_fa": "دموی زنده",
+      "stack": "FastAPI · Whisper · Docker",
+      "en": "Transcribe Persian voice messages in the browser without uploading the audio. Or self-host a searchable archive with subtitles.",
+      "fa": "پیام صوتی فارسی را بدون بارگذاری صدا در مرورگر به متن تبدیل کنید. نسخهٔ خودمیزبان آرشیو و زیرنویس هم دارد."
+    },
+    {
+      "repo": "bank-sms-ir",
+      "title": "bank-sms-ir",
+      "title_fa": "bank-sms-ir",
+      "tag": "LIVE DEMO",
+      "tag_fa": "دموی زنده",
+      "stack": "Python · TypeScript · Kotlin",
+      "en": "Turn Iranian bank messages into transactions offline. One spec, three implementations, checked against the same examples.",
+      "fa": "پیامک بانکی را آفلاین به تراکنش تبدیل کنید. سه پیاده‌سازی با یک قرارداد و مجموعه‌ آزمون مشترک."
+    },
+    {
+      "repo": "docubot",
+      "title": "DocuBot",
+      "title_fa": "DocuBot",
+      "tag": "RAG",
+      "tag_fa": "RAG",
+      "stack": "Django · Celery · pgvector",
+      "en": "Ask a PDF a question and check the cited page. PostgreSQL full-text search and pgvector combine their rankings with RRF.",
+      "fa": "از یک سند بپرسید و صفحهٔ منبع را ببینید. جست‌وجوی متنی و برداری در PostgreSQL با روش RRF ترکیب می‌شوند."
+    },
+    {
+      "repo": "SecureSync",
+      "title": "SecureSync",
+      "title_fa": "SecureSync",
+      "tag": "SYSTEMS",
+      "tag_fa": "سیستم‌ها",
+      "stack": "Python · cryptography · asyncio",
+      "en": "Peer-to-peer file sync with resumable transfers. In a 48 MiB test, a retry after a cut at 75% sent only the missing 12 MiB.",
+      "fa": "همگام‌سازی همتابه‌همتا با ادامهٔ انتقال. در آزمون فایل ۴۸ مِبی‌بایتی پس از قطع در ۷۵٪ فقط ۱۲ مِبی‌بایت ارسال شد."
+    },
+    {
       "repo": "code-city",
       "title": "Code City",
       "title_fa": "شهر کد · Code City",
@@ -30,16 +70,6 @@
       "stack": "Three.js · TypeScript · no backend",
       "en": "Explore any public GitHub repo as a living 3D city: folders become districts, files towers, imports roads, and the latest CI run sets the weather.",
       "fa": "هر مخزن عمومی گیت‌هاب را مثل یک شهر سه‌بعدی زنده بگردید: پوشه‌ها محله، فایل‌ها برج، importها خیابان و آخرین اجرای CI وضعیت هوا."
-    },
-    {
-      "repo": "sokhan",
-      "title": "Sokhan",
-      "title_fa": "سخن · Sokhan",
-      "tag": "LIVE DEMO",
-      "tag_fa": "دموی زنده",
-      "stack": "FastAPI · Whisper · Docker",
-      "en": "Persian speech-to-text in the browser: audio never leaves your device. Self-host it for subtitles, a searchable archive, Telegram and MCP.",
-      "fa": "تبدیل گفتار فارسی به متن در مرورگر، بدون خروج صدا از دستگاه. نسخهٔ خودمیزبان: زیرنویس، آرشیو قابل جست‌وجو، تلگرام و MCP."
     },
     {
       "repo": "Machine-Learning",
@@ -72,26 +102,6 @@
       "fa": "نوبت‌دهی چندکسب‌وکاری با تقویم شمسی و پرداخت زرین‌پال؛ قفل سطح رکورد تا یک نوبت هرگز دو بار رزرو نشود."
     },
     {
-      "repo": "docubot",
-      "title": "DocuBot",
-      "title_fa": "DocuBot",
-      "tag": "RAG",
-      "tag_fa": "RAG",
-      "stack": "Django · Celery · pgvector",
-      "en": "Upload PDFs, ask questions, get streamed answers whose [n] citations point to the exact page. Hybrid BM25 + pgvector retrieval.",
-      "fa": "PDF بارگذاری کنید، بپرسید و پاسخ جریانی بگیرید که هر ارجاعش به صفحهٔ دقیق می‌رسد. بازیابی ترکیبی BM25 و pgvector."
-    },
-    {
-      "repo": "bank-sms-ir",
-      "title": "bank-sms-ir",
-      "title_fa": "bank-sms-ir",
-      "tag": "LIVE DEMO",
-      "tag_fa": "دموی زنده",
-      "stack": "Python · TypeScript · Kotlin",
-      "en": "Parses Iranian bank SMS into structured transactions: offline, zero dependencies, one spec implemented in Python, TypeScript and Kotlin.",
-      "fa": "پیامک بانک‌های ایران را به تراکنش ساخت‌یافته تبدیل می‌کند؛ آفلاین، بدون وابستگی، با یک مشخصه در Python، TypeScript و Kotlin."
-    },
-    {
       "repo": "flowforge",
       "title": "FlowForge",
       "title_fa": "FlowForge",
@@ -110,16 +120,6 @@
       "stack": "C++17 · zero dependencies",
       "en": "Version control from scratch in dependency-free C++17: hand-written SHA-256, LCS diff and a rename-aware three-way merge.",
       "fa": "کنترل نسخه از صفر با C++17 بدون وابستگی: SHA-256 دست‌نویس، diff با LCS و ادغام سه‌طرفه با تشخیص تغییر نام."
-    },
-    {
-      "repo": "SecureSync",
-      "title": "SecureSync",
-      "title_fa": "SecureSync",
-      "tag": "34 ADRs",
-      "tag_fa": "۳۴ ADR",
-      "stack": "Python · cryptography · asyncio",
-      "en": "Encrypted peer-to-peer file sync built from scratch: AES-256-GCM, Ed25519 trust-on-first-use and content-defined chunking.",
-      "fa": "همگام‌سازی رمزنگاری‌شدهٔ همتا‌به‌همتا از صفر: AES-256-GCM، احراز Ed25519 و قطعه‌بندی مبتنی بر محتوا."
     }
   ]
 }

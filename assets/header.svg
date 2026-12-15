@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-label="Abolfazl Ranjbaran — Full-stack, AI and DevOps engineer">
-  <title>Abolfazl Ranjbaran — Full-stack, AI &amp; DevOps engineer</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-label="Abolfazl Ranjbaran — Backend and applied AI engineer">
+  <title>Abolfazl Ranjbaran — Backend &amp; applied AI engineer</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0b1020"/>
@@ -45,14 +45,14 @@
   <rect x="0.75" y="0.75" width="898.5" height="258.5" rx="16" fill="none" stroke="#2a3050" stroke-width="1.5"/>
 
   <text x="48" y="86" class="name" fill="url(#name)">Abolfazl Ranjbaran</text>
-  <text x="50" y="120" class="role">Full-stack · AI · DevOps Engineer</text>
+  <text x="50" y="120" class="role">Backend &amp; Applied AI Engineer</text>
   <text x="50" y="146" class="meta">Isfahan, Iran  ·  Computer Science @ Isfahan University of Technology</text>
 
   <text x="50" y="181" class="prompt">$ building</text>
     <clipPath id="type0"><rect x="170" y="160" height="30" width="0">
       <animate attributeName="width" dur="24s" repeatCount="indefinite" keyTimes="0.0000;0.0667;0.1479;0.1562;1.0000" values="0;308;308;0;0"/>
     </rect></clipPath>
-    <text x="170" y="181" clip-path="url(#type0)" class="typed">3D cities from any GitHub repo</text>
+    <text x="170" y="181" clip-path="url(#type0)" class="typed">offline tools for Persian text</text>
     <clipPath id="type1"><rect x="170" y="160" height="30" width="0">
       <animate attributeName="width" dur="24s" repeatCount="indefinite" keyTimes="0.0000;0.1667;0.2333;0.3146;0.3229;1.0000" values="0;0;380;380;0;0"/>
     </rect></clipPath>
@@ -64,7 +64,7 @@
     <clipPath id="type3"><rect x="170" y="160" height="30" width="0">
       <animate attributeName="width" dur="24s" repeatCount="indefinite" keyTimes="0.0000;0.5000;0.5667;0.6479;0.6562;1.0000" values="0;0;258;258;0;0"/>
     </rect></clipPath>
-    <text x="170" y="181" clip-path="url(#type3)" class="typed">honest WireGuard VPN apps</text>
+    <text x="170" y="181" clip-path="url(#type3)" class="typed">resumable file transfers</text>
     <clipPath id="type4"><rect x="170" y="160" height="30" width="0">
       <animate attributeName="width" dur="24s" repeatCount="indefinite" keyTimes="0.0000;0.6667;0.7333;0.8146;0.8229;1.0000" values="0;0;319;319;0;0"/>
     </rect></clipPath>
@@ -72,7 +72,7 @@
     <clipPath id="type5"><rect x="170" y="160" height="30" width="0">
       <animate attributeName="width" dur="24s" repeatCount="indefinite" keyTimes="0.0000;0.8333;0.9000;0.9812;0.9896;1.0000" values="0;0;227;227;0;0"/>
     </rect></clipPath>
-    <text x="170" y="181" clip-path="url(#type5)" class="typed">next up: learning Rust</text>
+    <text x="170" y="181" clip-path="url(#type5)" class="typed">search for Persian notes</text>
   <rect x="170" y="166" width="9" height="19" rx="1" fill="#e0af68">
     <animate attributeName="x" dur="24s" repeatCount="indefinite" keyTimes="0.0000;0.0667;0.1479;0.1562;0.1667;0.2333;0.3146;0.3229;0.3333;0.4000;0.4813;0.4896;0.5000;0.5667;0.6479;0.6562;0.6667;0.7333;0.8146;0.8229;0.8333;0.9000;0.9812;0.9896;1.0000" values="170;478;478;170;170;550;550;170;170;529;529;170;170;428;428;170;170;489;489;170;170;397;397;170;170"/>
     <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="0.9s" repeatCount="indefinite"/>
