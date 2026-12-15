@@ -25,13 +25,27 @@
   <a href="https://github.com/Abolfazlrwm/sokhan"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/card-sokhan-fa-light.svg"><img src="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/card-sokhan-fa-dark.svg" alt="sokhan: پیام صوتی فارسی را بدون بارگذاری صدا در مرورگر به متن تبدیل کنید. نسخهٔ خودمیزبان آرشیو و زیرنویس هم دارد." width="49%"></picture></a>
   <a href="https://github.com/Abolfazlrwm/bank-sms-ir"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/card-bank-sms-ir-fa-light.svg"><img src="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/card-bank-sms-ir-fa-dark.svg" alt="bank-sms-ir: پیامک بانکی را آفلاین به تراکنش تبدیل کنید. سه پیاده‌سازی با یک قرارداد و مجموعه‌ آزمون مشترک." width="49%"></picture></a>
 </p>
-<p align="center"><sub><a href="https://huggingface.co/spaces/Abol0pati/sokhan-fa-demo">دموی سخن</a> · <a href="https://github.com/Abolfazlrwm/sokhan/tree/main/benchmarks">سنجش خطا</a> &nbsp; | &nbsp; <a href="https://abolfazlrwm.github.io/bank-sms-ir/">آزمایش پیامک</a> · <a href="https://github.com/Abolfazlrwm/hesab">کاربرد در حساب</a></sub></p>
+<p align="center" dir="rtl">
+  <a href="https://abolfazlrwm.github.io/bank-sms-ir/"><strong>تحلیل پیامک نمونه</strong></a> · <a href="https://github.com/Abolfazlrwm/hesab">کاربرد در حساب</a> &nbsp; | &nbsp;
+  <a href="https://huggingface.co/spaces/Abol0pati/sokhan-fa-demo"><strong>مقایسهٔ خروجی‌های سخن</strong></a> · <a href="https://github.com/Abolfazlrwm/sokhan/blob/main/benchmarks/results/browser-live-37.json">نتایج ۳۷ کلیپ</a>
+</p>
 
 <p align="center">
   <a href="https://github.com/Abolfazlrwm/docubot"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/card-docubot-fa-light.svg"><img src="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/card-docubot-fa-dark.svg" alt="docubot: از یک سند بپرسید و صفحهٔ منبع را ببینید. جست‌وجوی متنی و برداری در PostgreSQL با روش RRF ترکیب می‌شوند." width="49%"></picture></a>
   <a href="https://github.com/Abolfazlrwm/SecureSync"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/card-SecureSync-fa-light.svg"><img src="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/card-SecureSync-fa-dark.svg" alt="SecureSync: همگام‌سازی همتابه‌همتا با ادامهٔ انتقال. در آزمون فایل ۴۸ مِبی‌بایتی پس از قطع در ۷۵٪ فقط ۱۲ مِبی‌بایت ارسال شد." width="49%"></picture></a>
 </p>
-<p align="center"><sub><a href="https://abolfazlrwm.github.io/docubot/">راهنمای DocuBot</a> · <a href="https://github.com/Abolfazlrwm/docubot/blob/main/apps/chat/retrieval.py">کد بازیابی</a> &nbsp; | &nbsp; <a href="https://github.com/Abolfazlrwm/SecureSync/blob/main/benchmarks/bench_resume.py">آزمون ادامهٔ انتقال</a> · <a href="https://securesync-zeta.vercel.app/demo/">دموی همگام‌سازی</a></sub></p>
+<p align="center" dir="rtl">
+  <a href="https://securesync-zeta.vercel.app/demo/"><strong>دموی همگام‌سازی دو دستگاه</strong></a> · <a href="https://securesync-zeta.vercel.app/performance/#resumable-transfers-adr-0032">حجم ارسال مجدد</a> &nbsp; | &nbsp;
+  <a href="https://abolfazlrwm.github.io/docubot/#walkthrough"><strong>مقایسهٔ جست‌وجو در DocuBot</strong></a> · <a href="https://github.com/Abolfazlrwm/docubot/blob/main/apps/chat/ranking.py">کد رتبه‌بندی</a>
+</p>
+
+<p align="center" dir="rtl">
+  <strong>آخرین نسخه‌ها:</strong>
+  <a href="https://github.com/Abolfazlrwm/sokhan/releases/latest">Sokhan</a> ·
+  <a href="https://github.com/Abolfazlrwm/bank-sms-ir/releases/latest">bank-sms-ir</a> ·
+  <a href="https://github.com/Abolfazlrwm/docubot/releases/latest">DocuBot</a> ·
+  <a href="https://github.com/Abolfazlrwm/SecureSync/releases/latest">SecureSync</a>
+</p>
 
 <div dir="rtl">
 

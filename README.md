@@ -13,7 +13,7 @@
 
 </div>
 
-I build backend systems and Persian-language tools for speech, search and offline use. I study computer science at Isfahan University of Technology.
+I build backend systems and tools that transcribe Persian speech, search documents and turn bank texts into transactions offline. I study computer science at Isfahan University of Technology.
 
 ## Selected work
 
@@ -21,13 +21,27 @@ I build backend systems and Persian-language tools for speech, search and offlin
   <a href="https://github.com/Abolfazlrwm/sokhan"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/card-sokhan-en-light.svg"><img src="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/card-sokhan-en-dark.svg" alt="sokhan: Transcribe Persian voice messages in the browser without uploading the audio. Or self-host a searchable archive with subtitles." width="49%"></picture></a>
   <a href="https://github.com/Abolfazlrwm/bank-sms-ir"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/card-bank-sms-ir-en-light.svg"><img src="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/card-bank-sms-ir-en-dark.svg" alt="bank-sms-ir: Turn Iranian bank messages into transactions offline. One spec, three implementations, checked against the same examples." width="49%"></picture></a>
 </p>
-<p align="center"><sub><a href="https://huggingface.co/spaces/Abol0pati/sokhan-fa-demo">Try Sokhan</a> · <a href="https://github.com/Abolfazlrwm/sokhan/tree/main/benchmarks">Measurements</a> &nbsp; | &nbsp; <a href="https://abolfazlrwm.github.io/bank-sms-ir/">Try a bank message</a> · <a href="https://github.com/Abolfazlrwm/hesab">Used in Hesab</a></sub></p>
+<p align="center" dir="ltr">
+  <a href="https://huggingface.co/spaces/Abol0pati/sokhan-fa-demo"><strong>Compare Sokhan transcripts</strong></a> · <a href="https://github.com/Abolfazlrwm/sokhan/blob/main/benchmarks/results/browser-live-37.json">37-clip results</a> &nbsp; | &nbsp;
+  <a href="https://abolfazlrwm.github.io/bank-sms-ir/"><strong>Parse a sample SMS</strong></a> · <a href="https://github.com/Abolfazlrwm/hesab">Used in Hesab</a>
+</p>
 
 <p align="center">
   <a href="https://github.com/Abolfazlrwm/docubot"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/card-docubot-en-light.svg"><img src="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/card-docubot-en-dark.svg" alt="docubot: Ask a PDF a question and check the cited page. PostgreSQL full-text search and pgvector combine their rankings with RRF." width="49%"></picture></a>
   <a href="https://github.com/Abolfazlrwm/SecureSync"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/card-SecureSync-en-light.svg"><img src="https://raw.githubusercontent.com/Abolfazlrwm/Abolfazlrwm/output/card-SecureSync-en-dark.svg" alt="SecureSync: Peer-to-peer file sync with resumable transfers. In a 48 MiB test, a retry after a cut at 75% sent only the missing 12 MiB." width="49%"></picture></a>
 </p>
-<p align="center"><sub><a href="https://abolfazlrwm.github.io/docubot/">DocuBot guide</a> · <a href="https://github.com/Abolfazlrwm/docubot/blob/main/apps/chat/retrieval.py">Retrieval code</a> &nbsp; | &nbsp; <a href="https://github.com/Abolfazlrwm/SecureSync/blob/main/benchmarks/bench_resume.py">Resume benchmark</a> · <a href="https://securesync-zeta.vercel.app/demo/">Sync demo</a></sub></p>
+<p align="center" dir="ltr">
+  <a href="https://abolfazlrwm.github.io/docubot/#walkthrough"><strong>Compare DocuBot search modes</strong></a> · <a href="https://github.com/Abolfazlrwm/docubot/blob/main/apps/chat/ranking.py">Ranking code</a> &nbsp; | &nbsp;
+  <a href="https://securesync-zeta.vercel.app/demo/"><strong>Watch two devices sync</strong></a> · <a href="https://securesync-zeta.vercel.app/performance/#resumable-transfers-adr-0032">Retry costs</a>
+</p>
+
+<p align="center" dir="ltr">
+  <strong>Latest releases:</strong>
+  <a href="https://github.com/Abolfazlrwm/sokhan/releases/latest">Sokhan</a> ·
+  <a href="https://github.com/Abolfazlrwm/bank-sms-ir/releases/latest">bank-sms-ir</a> ·
+  <a href="https://github.com/Abolfazlrwm/docubot/releases/latest">DocuBot</a> ·
+  <a href="https://github.com/Abolfazlrwm/SecureSync/releases/latest">SecureSync</a>
+</p>
 
 **Also:** [Bilingual tools catalog](https://github.com/Abolfazlrwm/awesome-scripts) · [Explore a repository in 3D](https://abolfazlrwm.github.io/code-city/) · [Jalali appointment booking](https://github.com/Abolfazlrwm/nobat)
 
