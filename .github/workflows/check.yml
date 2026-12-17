@@ -1,0 +1,80 @@
+name: Check profile
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: '41 4 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-profile-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  render:
+    name: Render cards (no publish)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Byte-compile the renderer
+        run: python -m py_compile scripts/profile_cards.py
+
+      - name: Render every card into a scratch folder
+        run: python scripts/profile_cards.py --config profile.json --out "$RUNNER_TEMP/dist"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Every image the READMEs reference is rendered or committed
+        shell: python
+        run: |
+          import os
+          import pathlib
+          import re
+          import sys
+
+          dist = pathlib.Path(os.environ["RUNNER_TEMP"]) / "dist"
+          missing = []
+          for readme in ("README.md", "README.fa.md"):
+              text = pathlib.Path(readme).read_text(encoding="utf-8")
+              for name in sorted(set(re.findall(r"Abolfazlrwm/Abolfazlrwm/output/([\w.-]+\.svg)", text))):
+                  if not (dist / name).is_file():
+                      missing.append(f"{readme}: output/{name} is not rendered")
+              for path in sorted(set(re.findall(r'src="\./([^"]+)"', text))):
+                  if not pathlib.Path(path).is_file():
+                      missing.append(f"{readme}: ./{path} does not exist")
+          if missing:
+              print("\n".join(missing))
+              sys.exit(1)
+          print(f"All referenced images exist ({len(list(dist.glob('*.svg')))} rendered cards).")
+
+  links:
+    name: Links in both READMEs
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Check links
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress
+            --max-retries 4
+            --retry-wait-time 5
+            --timeout 30
+            --accept 200,206,429
+            --exclude 'linkedin\.com'
+            --exclude '^mailto:'
+            README.md README.fa.md
+          fail: true

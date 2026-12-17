@@ -1,0 +1,21 @@
+name: Correction
+description: A broken link, an outdated number or a card that renders incorrectly on the profile page.
+labels: ["correction"]
+body:
+  - type: dropdown
+    id: page
+    attributes:
+      label: Page
+      options:
+        - English README
+        - Persian README
+        - Both
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+      description: Paste the link or quote the text. For cards, say whether you use the light or dark theme.
+    validations:
+      required: true
