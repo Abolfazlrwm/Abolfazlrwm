@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question or collaboration
+    url: https://www.linkedin.com/in/abolfazl-ranjbaran-8307b1353/
+    about: Reach me on LinkedIn or by email (abolfazlranjbaran.dev@gmail.com).
+  - name: Problem in one of my projects
+    url: https://github.com/Abolfazlrwm?tab=repositories
+    about: Please open the issue in that project's repository.
