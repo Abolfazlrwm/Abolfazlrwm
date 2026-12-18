@@ -88,7 +88,7 @@ I build backend systems and tools that transcribe Persian speech, search documen
 
 **Infrastructure:** [flowforge](https://github.com/Abolfazlrwm/flowforge) · [stacksmith](https://github.com/Abolfazlrwm/stacksmith) · [rategate](https://github.com/Abolfazlrwm/rategate) · [netscope](https://github.com/Abolfazlrwm/netscope) · [patrik-vpn](https://github.com/Abolfazlrwm/patrik-vpn)
 
-**Developer tools and CS fundamentals:** [awesome-scripts](https://github.com/Abolfazlrwm/awesome-scripts) · [Devloom](https://github.com/Abolfazlrwm/Devloom) · [hyperfinder](https://github.com/Abolfazlrwm/hyperfinder) · [Car-Rental-System](https://github.com/Abolfazlrwm/Car-Rental-System) · [My-Git](https://github.com/Abolfazlrwm/My-Git)
+**Developer tools and CS fundamentals:** [awesome-scripts](https://github.com/Abolfazlrwm/awesome-scripts) · [Devloom](https://github.com/Abolfazlrwm/Devloom) · [hyperfinder](https://github.com/Abolfazlrwm/hyperfinder) · [Car-Rental-System](https://github.com/Abolfazlrwm/Car-Rental-System) · [My-Git](https://github.com/Abolfazlrwm/My-Git) · [ChessAIPro](https://github.com/Abolfazlrwm/ChessAIPro)
 
 [All public repositories](https://github.com/Abolfazlrwm?tab=repositories)
 

@@ -110,7 +110,7 @@
 
 **زیرساخت:** [flowforge](https://github.com/Abolfazlrwm/flowforge) · [stacksmith](https://github.com/Abolfazlrwm/stacksmith) · [rategate](https://github.com/Abolfazlrwm/rategate) · [netscope](https://github.com/Abolfazlrwm/netscope) · [patrik-vpn](https://github.com/Abolfazlrwm/patrik-vpn)
 
-**ابزارهای توسعه و مبانی کامپیوتر:** [awesome-scripts](https://github.com/Abolfazlrwm/awesome-scripts) · [Devloom](https://github.com/Abolfazlrwm/Devloom) · [hyperfinder](https://github.com/Abolfazlrwm/hyperfinder) · [Car-Rental-System](https://github.com/Abolfazlrwm/Car-Rental-System) · [My-Git](https://github.com/Abolfazlrwm/My-Git)
+**ابزارهای توسعه و مبانی کامپیوتر:** [awesome-scripts](https://github.com/Abolfazlrwm/awesome-scripts) · [Devloom](https://github.com/Abolfazlrwm/Devloom) · [hyperfinder](https://github.com/Abolfazlrwm/hyperfinder) · [Car-Rental-System](https://github.com/Abolfazlrwm/Car-Rental-System) · [My-Git](https://github.com/Abolfazlrwm/My-Git) · [ChessAIPro](https://github.com/Abolfazlrwm/ChessAIPro)
 
 [فهرست کامل مخزن‌ها](https://github.com/Abolfazlrwm?tab=repositories)
 
