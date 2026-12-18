@@ -14,7 +14,7 @@
 
 </div>
 
-I build backend systems and tools that transcribe Persian speech, search documents and turn bank texts into transactions offline. I study computer science at Isfahan University of Technology.
+I build backend systems and tools that transcribe Persian speech, search documents and turn bank texts into transactions offline. I study computer engineering at Isfahan University of Technology and live in Mashhad, Iran.
 
 ## Selected work
 
