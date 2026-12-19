@@ -58,6 +58,7 @@
 
 ## مشارکت در پروژه‌های متن‌باز
 
+- [python-stdnum ۵۳۶](https://github.com/arthurdejong/python-stdnum/pull/536) — اعتبارسنجی کد ملی ایران را به این کتابخانه اضافه کردم.
 - [Linger ۸۵۴](https://github.com/simplexai-labs/linger/pull/854) — از ذخیرهٔ دوبارهٔ یک پیش‌نویس در اجرای هم‌زمان جلوگیری کردم.
 - [iran-bourse-mcp ۲۶](https://github.com/msmahdinejad/iran-bourse-mcp/pull/26) — زمان نامعتبر معاملات را به‌جای کوتاه‌کردن بی‌صدا، به کاربر گزارش کردم.
 
@@ -68,7 +69,7 @@
 
 <div dir="rtl">
 
-**[۵۱ پول‌ریکوئست ادغام‌شده](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3AAbolfazlrwm+-user%3AAbolfazlrwm&type=pullrequests) در ۱۳ پروژهٔ عمومی** · <sub>تا ۱۴ دسامبر ۲۰۲۶</sub>
+**[۵۴ پول‌ریکوئست ادغام‌شده](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3AAbolfazlrwm+-user%3AAbolfazlrwm&type=pullrequests) در ۱۶ پروژهٔ عمومی** · <sub>تا ۱۹ دسامبر ۲۰۲۶. نگهدارندهٔ python-stdnum درخواست ۵۳۶ را دستی ادغام کرد، برای همین گیت‌هاب آن را بسته نشان می‌دهد.</sub>
 
 | پروژه | تعداد ادغام‌ها | نمونهٔ مشارکت |
 | ---: | :---: | ---: |
@@ -80,11 +81,14 @@
 | [GenOffice](https://github.com/genspark-ai/genoffice/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۳ | مشکل ناپدید شدن سایر ویرایش‌ها پس از حذف پیوند در یک پاراگراف ورد را رفع کردم. [درخواست ۳۰۱۳](https://github.com/genspark-ai/genoffice/pull/3013) |
 | [CodeTree](https://github.com/rezamardani01/codetree/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۳ | خروجی تعاملی و آفلاین HTML را به خط فرمان و برنامهٔ دسکتاپ اضافه کردم. [درخواست ۲](https://github.com/rezamardani01/codetree/pull/2) |
 | [Macron-Agent](https://github.com/Metixpro/Macron-Agent/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۲ | نمایش مسیرها را اصلاح کردم تا پوشه‌های دیگر به‌اشتباه زیرپوشهٔ خانه نشان داده نشوند. [درخواست ۱۵](https://github.com/Metixpro/Macron-Agent/pull/15) |
+| [python-stdnum](https://github.com/arthurdejong/python-stdnum/commits?author=Abolfazlrwm) | ۱ | اعتبارسنجی کد ملی ایران را همراه با پشتیبانی از ارقام فارسی و عربی به این کتابخانه اضافه کردم. [درخواست ۵۳۶](https://github.com/arthurdejong/python-stdnum/pull/536) |
 | [Station](https://github.com/Yakumy/Station/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۱ | تنظیمات تأییدشدهٔ میان‌برهای صفحه‌کلید را پس از بارگذاری مجدد حفظ کردم. [درخواست ۳۲](https://github.com/Yakumy/Station/pull/32) |
-| [herdr-redline](https://github.com/iampedii/herdr-redline/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۱ | رنگ‌بندی کد پس از پایان کامنت بلوکی در همان خط را اصلاح کردم. [درخواست ۷](https://github.com/iampedii/herdr-redline/pull/7) |
+| [Breeze](https://github.com/nelthaarion/breeze/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۱ | احراز هویت اختیاری با JWT و کلید API، محدودسازی ترکیبی نرخ درخواست‌ها و پشتیبانی داخلی از TLS را به این فریم‌ورک وب Go اضافه کردم. [درخواست ۷۶](https://github.com/nelthaarion/breeze/pull/76) |
 | [iran-bourse-mcp](https://github.com/msmahdinejad/iran-bourse-mcp/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۱ | اعتبارسنجی زمان معامله را اصلاح کردم تا ورودی نامعتبر پذیرفته نشود. [درخواست ۲۶](https://github.com/msmahdinejad/iran-bourse-mcp/pull/26) |
-| [work-buddy-rtl](https://github.com/MohammadMehdiSadeghi/work-buddy-rtl/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۱ | اثر اعداد و علائم ابتدای متن را بر تشخیص جهت نوشتار برطرف کردم. [درخواست ۱](https://github.com/MohammadMehdiSadeghi/work-buddy-rtl/pull/1) |
+| [herdr-redline](https://github.com/iampedii/herdr-redline/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۱ | رنگ‌بندی کد پس از پایان کامنت بلوکی در همان خط را اصلاح کردم. [درخواست ۷](https://github.com/iampedii/herdr-redline/pull/7) |
 | [Terbian](https://github.com/deepcodecreate/Terbian-Debian-For-Android/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۱ | رابط کاربری اندروید را به فارسی ترجمه کردم. [درخواست ۱](https://github.com/deepcodecreate/Terbian-Debian-For-Android/pull/1) |
+| [FastWorker](https://github.com/neul-labs/fastworker/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۱ | تستی را که به‌خاطر خاموش‌نشدن سرویس کشف گیر می‌کرد اصلاح کردم و هر ۱۷ تست کشف را دوباره به CI برگرداندم. [درخواست ۳۲](https://github.com/neul-labs/fastworker/pull/32) |
+| [work-buddy-rtl](https://github.com/MohammadMehdiSadeghi/work-buddy-rtl/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۱ | اثر اعداد و علائم ابتدای متن را بر تشخیص جهت نوشتار برطرف کردم. [درخواست ۱](https://github.com/MohammadMehdiSadeghi/work-buddy-rtl/pull/1) |
 
 </div>
 

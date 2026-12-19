@@ -48,13 +48,14 @@ I build backend systems and tools that transcribe Persian speech, search documen
 
 ## Open-source contributions
 
+- [python-stdnum #536](https://github.com/arthurdejong/python-stdnum/pull/536) — Added validation for Iranian national identity codes (Kod-e Melli).
 - [Linger #854](https://github.com/simplexai-labs/linger/pull/854) — Prevented concurrent jobs from saving a draft twice.
 - [iran-bourse-mcp #26](https://github.com/msmahdinejad/iran-bourse-mcp/pull/26) — Rejected malformed trade times instead of silently shortening them.
 
 <details>
 <summary>All projects and merged pull requests</summary>
 
-**[51 merged pull requests](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3AAbolfazlrwm+-user%3AAbolfazlrwm&type=pullrequests) across 13 public projects** · <sub>As of 14 Dec 2026</sub>
+**[54 merged pull requests](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3AAbolfazlrwm+-user%3AAbolfazlrwm&type=pullrequests) across 16 public projects** · <sub>As of 19 Dec 2026. python-stdnum merged #536 by hand, so GitHub shows it as closed.</sub>
 
 | Project | Merged PRs | Selected contribution |
 | :--- | :---: | :--- |
@@ -66,11 +67,14 @@ I build backend systems and tools that transcribe Persian speech, search documen
 | [GenOffice](https://github.com/genspark-ai/genoffice/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 3 | Kept tracked edits visible after a link was deleted in a Word paragraph. [#3013](https://github.com/genspark-ai/genoffice/pull/3013) |
 | [CodeTree](https://github.com/rezamardani01/codetree/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 3 | Added interactive offline HTML reports to the CLI and desktop app. [#2](https://github.com/rezamardani01/codetree/pull/2) |
 | [Macron-Agent](https://github.com/Metixpro/Macron-Agent/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 2 | Fixed path labels that placed unrelated folders under the home directory. [#15](https://github.com/Metixpro/Macron-Agent/pull/15) |
+| [python-stdnum](https://github.com/arthurdejong/python-stdnum/commits?author=Abolfazlrwm) | 1 | Added validation for Iranian national identity codes (Kod-e Melli), including Persian and Arabic-Indic digits. [#536](https://github.com/arthurdejong/python-stdnum/pull/536) |
 | [Station](https://github.com/Yakumy/Station/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 1 | Preserved approved keyboard shortcut replacements when settings reload. [#32](https://github.com/Yakumy/Station/pull/32) |
-| [herdr-redline](https://github.com/iampedii/herdr-redline/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 1 | Restored syntax highlighting after a block comment on the same line. [#7](https://github.com/iampedii/herdr-redline/pull/7) |
+| [Breeze](https://github.com/nelthaarion/breeze/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 1 | Added opt-in JWT and API key authentication, composite rate limiting and native TLS to the Go web framework. [#76](https://github.com/nelthaarion/breeze/pull/76) |
 | [iran-bourse-mcp](https://github.com/msmahdinejad/iran-bourse-mcp/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 1 | Rejected malformed trade times instead of silently shortening them. [#26](https://github.com/msmahdinejad/iran-bourse-mcp/pull/26) |
-| [work-buddy-rtl](https://github.com/MohammadMehdiSadeghi/work-buddy-rtl/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 1 | Stopped leading digits and punctuation from setting text direction. [#1](https://github.com/MohammadMehdiSadeghi/work-buddy-rtl/pull/1) |
+| [herdr-redline](https://github.com/iampedii/herdr-redline/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 1 | Restored syntax highlighting after a block comment on the same line. [#7](https://github.com/iampedii/herdr-redline/pull/7) |
 | [Terbian](https://github.com/deepcodecreate/Terbian-Debian-For-Android/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 1 | Translated the Android interface into Persian. [#1](https://github.com/deepcodecreate/Terbian-Debian-For-Android/pull/1) |
+| [FastWorker](https://github.com/neul-labs/fastworker/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 1 | Fixed a test that hung by leaving service discovery running, and returned all 17 discovery tests to CI. [#32](https://github.com/neul-labs/fastworker/pull/32) |
+| [work-buddy-rtl](https://github.com/MohammadMehdiSadeghi/work-buddy-rtl/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 1 | Stopped leading digits and punctuation from setting text direction. [#1](https://github.com/MohammadMehdiSadeghi/work-buddy-rtl/pull/1) |
 
 </details>
 
