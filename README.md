@@ -55,11 +55,12 @@ I build backend systems and tools that transcribe Persian speech, search documen
 <details>
 <summary>All projects and merged pull requests</summary>
 
-**[54 merged pull requests](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3AAbolfazlrwm+-user%3AAbolfazlrwm&type=pullrequests) across 16 public projects** · <sub>As of 19 Dec 2026. python-stdnum merged #536 by hand, so GitHub shows it as closed.</sub>
+**[71 merged pull requests](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3AAbolfazlrwm+-user%3AAbolfazlrwm&type=pullrequests) across 19 public projects** · <sub>As of 20 Dec 2026. python-stdnum merged #536 by hand, so GitHub shows it as closed.</sub>
 
 | Project | Merged PRs | Selected contribution |
 | :--- | :---: | :--- |
 | [ZentraDeck](https://github.com/CyberRhythm/ZentraDeck/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 15 | Fixed a bug that hid saved names for built-in snippets. [#17](https://github.com/CyberRhythm/ZentraDeck/pull/17) |
+| [Atria](https://github.com/Panahifarah/atria/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 15 | Stopped the plugin broker from buffering a response past 5 MB, so one misbehaving host can't exhaust the tab's memory. [#19](https://github.com/Panahifarah/atria/pull/19) |
 | [Linger](https://github.com/simplexai-labs/linger/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 7 | Prevented concurrent jobs from saving the same draft twice. [#854](https://github.com/simplexai-labs/linger/pull/854) |
 | [Cowrie](https://github.com/cowrie/cowrie/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 6 | Fixed a Windows path issue that caused nested files to be skipped. [#40850](https://github.com/cowrie/cowrie/pull/40850) |
 | [Crude](https://github.com/opencrude/crude/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 6 | Kept UTF-8 characters intact when shortening event labels. [#5](https://github.com/opencrude/crude/pull/5) |
@@ -74,7 +75,9 @@ I build backend systems and tools that transcribe Persian speech, search documen
 | [herdr-redline](https://github.com/iampedii/herdr-redline/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 1 | Restored syntax highlighting after a block comment on the same line. [#7](https://github.com/iampedii/herdr-redline/pull/7) |
 | [Terbian](https://github.com/deepcodecreate/Terbian-Debian-For-Android/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 1 | Translated the Android interface into Persian. [#1](https://github.com/deepcodecreate/Terbian-Debian-For-Android/pull/1) |
 | [FastWorker](https://github.com/neul-labs/fastworker/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 1 | Fixed a test that hung by leaving service discovery running, and returned all 17 discovery tests to CI. [#32](https://github.com/neul-labs/fastworker/pull/32) |
+| [rankmill](https://github.com/Wareeday/rankmill/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 1 | Caught queries that appeared in both the training and test splits when they had only zero-grade judgments. [#130](https://github.com/Wareeday/rankmill/pull/130) |
 | [work-buddy-rtl](https://github.com/MohammadMehdiSadeghi/work-buddy-rtl/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 1 | Stopped leading digits and punctuation from setting text direction. [#1](https://github.com/MohammadMehdiSadeghi/work-buddy-rtl/pull/1) |
+| [Lyrix Player](https://github.com/ahmadrezagh671/LyrixPlayer/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 1 | Added tap-to-seek on timed lyric words and a loop for practicing a line. [#1](https://github.com/ahmadrezagh671/LyrixPlayer/pull/1) |
 
 </details>
 
