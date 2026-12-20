@@ -69,11 +69,12 @@
 
 <div dir="rtl">
 
-**[۵۴ پول‌ریکوئست ادغام‌شده](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3AAbolfazlrwm+-user%3AAbolfazlrwm&type=pullrequests) در ۱۶ پروژهٔ عمومی** · <sub>تا ۱۹ دسامبر ۲۰۲۶. نگهدارندهٔ python-stdnum درخواست ۵۳۶ را دستی ادغام کرد، برای همین گیت‌هاب آن را بسته نشان می‌دهد.</sub>
+**[۷۱ پول‌ریکوئست ادغام‌شده](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3AAbolfazlrwm+-user%3AAbolfazlrwm&type=pullrequests) در ۱۹ پروژهٔ عمومی** · <sub>تا ۲۰ دسامبر ۲۰۲۶. نگهدارندهٔ python-stdnum درخواست ۵۳۶ را دستی ادغام کرد، برای همین گیت‌هاب آن را بسته نشان می‌دهد.</sub>
 
 | پروژه | تعداد ادغام‌ها | نمونهٔ مشارکت |
 | ---: | :---: | ---: |
 | [ZentraDeck](https://github.com/CyberRhythm/ZentraDeck/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۱۵ | نمایش نام جدید قطعه‌کدهای پیش‌فرض را پس از تغییر نام اصلاح کردم. [درخواست ۱۷](https://github.com/CyberRhythm/ZentraDeck/pull/17) |
+| [Atria](https://github.com/Panahifarah/atria/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۱۵ | جلوی بافر شدن پاسخ‌های بزرگ‌تر از ۵ مگابایت افزونه‌ها را گرفتم تا یک میزبان خراب نتواند حافظهٔ تب را پر کند. [درخواست ۱۹](https://github.com/Panahifarah/atria/pull/19) |
 | [Linger](https://github.com/simplexai-labs/linger/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۷ | جلوی ذخیرهٔ تکراری پیش‌نویس را هنگام اجرای هم‌زمان دو کار گرفتم. [درخواست ۸۵۴](https://github.com/simplexai-labs/linger/pull/854) |
 | [Cowrie](https://github.com/cowrie/cowrie/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۶ | مشکل مسیرها در ویندوز را برطرف کردم تا فایل‌های زیرپوشه‌ها جا نمانند. [درخواست ۴۰۸۵۰](https://github.com/cowrie/cowrie/pull/40850) |
 | [Crude](https://github.com/opencrude/crude/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۶ | کوتاه‌سازی برچسب رویدادها را اصلاح کردم تا نویسه‌های چندبایتی ناقص نشوند. [درخواست ۵](https://github.com/opencrude/crude/pull/5) |
@@ -88,7 +89,9 @@
 | [herdr-redline](https://github.com/iampedii/herdr-redline/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۱ | رنگ‌بندی کد پس از پایان کامنت بلوکی در همان خط را اصلاح کردم. [درخواست ۷](https://github.com/iampedii/herdr-redline/pull/7) |
 | [Terbian](https://github.com/deepcodecreate/Terbian-Debian-For-Android/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۱ | رابط کاربری اندروید را به فارسی ترجمه کردم. [درخواست ۱](https://github.com/deepcodecreate/Terbian-Debian-For-Android/pull/1) |
 | [FastWorker](https://github.com/neul-labs/fastworker/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۱ | تستی را که به‌خاطر خاموش‌نشدن سرویس کشف گیر می‌کرد اصلاح کردم و هر ۱۷ تست کشف را دوباره به CI برگرداندم. [درخواست ۳۲](https://github.com/neul-labs/fastworker/pull/32) |
+| [rankmill](https://github.com/Wareeday/rankmill/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۱ | بررسی هم‌پوشانی داده‌های آموزش و آزمون را برای پرس‌وجوهایی که فقط داوری صفر دارند اصلاح کردم. [درخواست ۱۳۰](https://github.com/Wareeday/rankmill/pull/130) |
 | [work-buddy-rtl](https://github.com/MohammadMehdiSadeghi/work-buddy-rtl/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۱ | اثر اعداد و علائم ابتدای متن را بر تشخیص جهت نوشتار برطرف کردم. [درخواست ۱](https://github.com/MohammadMehdiSadeghi/work-buddy-rtl/pull/1) |
+| [Lyrix Player](https://github.com/ahmadrezagh671/LyrixPlayer/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۱ | امکان پرش با لمس واژه‌های زمان‌دار متن ترانه و تکرار یک خط برای تمرین را اضافه کردم. [درخواست ۱](https://github.com/ahmadrezagh671/LyrixPlayer/pull/1) |
 
 </div>
 
