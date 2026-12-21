@@ -55,7 +55,7 @@ I build backend systems and tools that transcribe Persian speech, search documen
 <details>
 <summary>All projects and merged pull requests</summary>
 
-**[71 merged pull requests](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3AAbolfazlrwm+-user%3AAbolfazlrwm&type=pullrequests) across 19 public projects** · <sub>As of 20 Dec 2026. python-stdnum merged #536 by hand, so GitHub shows it as closed.</sub>
+**73 accepted contributions across 21 public projects** · <sub>As of 21 Dec 2026: [72 merged PRs](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3AAbolfazlrwm+-user%3AAbolfazlrwm&type=pullrequests) and [1 integrated directly](https://github.com/arthurdejong/python-stdnum/commit/bd0399700ef45f4c54dce281f586f9744521d880) (python-stdnum #536).</sub>
 
 | Project | Merged PRs | Selected contribution |
 | :--- | :---: | :--- |
@@ -68,6 +68,7 @@ I build backend systems and tools that transcribe Persian speech, search documen
 | [GenOffice](https://github.com/genspark-ai/genoffice/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 3 | Kept tracked edits visible after a link was deleted in a Word paragraph. [#3013](https://github.com/genspark-ai/genoffice/pull/3013) |
 | [CodeTree](https://github.com/rezamardani01/codetree/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 3 | Added interactive offline HTML reports to the CLI and desktop app. [#2](https://github.com/rezamardani01/codetree/pull/2) |
 | [Macron-Agent](https://github.com/Metixpro/Macron-Agent/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 2 | Fixed path labels that placed unrelated folders under the home directory. [#15](https://github.com/Metixpro/Macron-Agent/pull/15) |
+| [Quasar](https://github.com/quasarframework/quasar/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 1 | Corrected Persian translations for expansion controls, date navigation and rich-text editing. [#18647](https://github.com/quasarframework/quasar/pull/18647) |
 | [python-stdnum](https://github.com/arthurdejong/python-stdnum/commits?author=Abolfazlrwm) | 1 | Added validation for Iranian national identity codes (Kod-e Melli), including Persian and Arabic-Indic digits. [#536](https://github.com/arthurdejong/python-stdnum/pull/536) |
 | [Station](https://github.com/Yakumy/Station/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 1 | Preserved approved keyboard shortcut replacements when settings reload. [#32](https://github.com/Yakumy/Station/pull/32) |
 | [Breeze](https://github.com/nelthaarion/breeze/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 1 | Added opt-in JWT and API key authentication, composite rate limiting and native TLS to the Go web framework. [#76](https://github.com/nelthaarion/breeze/pull/76) |
@@ -75,6 +76,7 @@ I build backend systems and tools that transcribe Persian speech, search documen
 | [herdr-redline](https://github.com/iampedii/herdr-redline/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 1 | Restored syntax highlighting after a block comment on the same line. [#7](https://github.com/iampedii/herdr-redline/pull/7) |
 | [Terbian](https://github.com/deepcodecreate/Terbian-Debian-For-Android/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 1 | Translated the Android interface into Persian. [#1](https://github.com/deepcodecreate/Terbian-Debian-For-Android/pull/1) |
 | [FastWorker](https://github.com/neul-labs/fastworker/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 1 | Fixed a test that hung by leaving service discovery running, and returned all 17 discovery tests to CI. [#32](https://github.com/neul-labs/fastworker/pull/32) |
+| [VirtRig](https://github.com/WIKKIwk/VirtRig/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 1 | Added a loopback Modbus RTU-over-TCP starter profile with an independent-client regression test. [#36](https://github.com/WIKKIwk/VirtRig/pull/36) |
 | [rankmill](https://github.com/Wareeday/rankmill/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 1 | Caught queries that appeared in both the training and test splits when they had only zero-grade judgments. [#130](https://github.com/Wareeday/rankmill/pull/130) |
 | [work-buddy-rtl](https://github.com/MohammadMehdiSadeghi/work-buddy-rtl/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 1 | Stopped leading digits and punctuation from setting text direction. [#1](https://github.com/MohammadMehdiSadeghi/work-buddy-rtl/pull/1) |
 | [Lyrix Player](https://github.com/ahmadrezagh671/LyrixPlayer/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 1 | Added tap-to-seek on timed lyric words and a loop for practicing a line. [#1](https://github.com/ahmadrezagh671/LyrixPlayer/pull/1) |

@@ -69,7 +69,7 @@
 
 <div dir="rtl">
 
-**[۷۱ پول‌ریکوئست ادغام‌شده](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3AAbolfazlrwm+-user%3AAbolfazlrwm&type=pullrequests) در ۱۹ پروژهٔ عمومی** · <sub>تا ۲۰ دسامبر ۲۰۲۶. نگهدارندهٔ python-stdnum درخواست ۵۳۶ را دستی ادغام کرد، برای همین گیت‌هاب آن را بسته نشان می‌دهد.</sub>
+**۷۳ مشارکت پذیرفته‌شده در ۲۱ پروژهٔ عمومی** · <sub>تا ۲۱ دسامبر ۲۰۲۶: [۷۲ PR ادغام‌شده](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3AAbolfazlrwm+-user%3AAbolfazlrwm&type=pullrequests) و [۱ مشارکت ادغام‌شده به‌صورت مستقیم](https://github.com/arthurdejong/python-stdnum/commit/bd0399700ef45f4c54dce281f586f9744521d880) (python-stdnum شمارهٔ ۵۳۶).</sub>
 
 | پروژه | تعداد ادغام‌ها | نمونهٔ مشارکت |
 | ---: | :---: | ---: |
@@ -82,6 +82,7 @@
 | [GenOffice](https://github.com/genspark-ai/genoffice/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۳ | مشکل ناپدید شدن سایر ویرایش‌ها پس از حذف پیوند در یک پاراگراف ورد را رفع کردم. [درخواست ۳۰۱۳](https://github.com/genspark-ai/genoffice/pull/3013) |
 | [CodeTree](https://github.com/rezamardani01/codetree/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۳ | خروجی تعاملی و آفلاین HTML را به خط فرمان و برنامهٔ دسکتاپ اضافه کردم. [درخواست ۲](https://github.com/rezamardani01/codetree/pull/2) |
 | [Macron-Agent](https://github.com/Metixpro/Macron-Agent/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۲ | نمایش مسیرها را اصلاح کردم تا پوشه‌های دیگر به‌اشتباه زیرپوشهٔ خانه نشان داده نشوند. [درخواست ۱۵](https://github.com/Metixpro/Macron-Agent/pull/15) |
+| [Quasar](https://github.com/quasarframework/quasar/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۱ | ترجمه‌های فارسی باز و بسته کردن بخش‌ها، پیمایش تاریخ و ویرایشگر متن را اصلاح کردم. [درخواست ۱۸۶۴۷](https://github.com/quasarframework/quasar/pull/18647) |
 | [python-stdnum](https://github.com/arthurdejong/python-stdnum/commits?author=Abolfazlrwm) | ۱ | اعتبارسنجی کد ملی ایران را همراه با پشتیبانی از ارقام فارسی و عربی به این کتابخانه اضافه کردم. [درخواست ۵۳۶](https://github.com/arthurdejong/python-stdnum/pull/536) |
 | [Station](https://github.com/Yakumy/Station/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۱ | تنظیمات تأییدشدهٔ میان‌برهای صفحه‌کلید را پس از بارگذاری مجدد حفظ کردم. [درخواست ۳۲](https://github.com/Yakumy/Station/pull/32) |
 | [Breeze](https://github.com/nelthaarion/breeze/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۱ | احراز هویت اختیاری با JWT و کلید API، محدودسازی ترکیبی نرخ درخواست‌ها و پشتیبانی داخلی از TLS را به این فریم‌ورک وب Go اضافه کردم. [درخواست ۷۶](https://github.com/nelthaarion/breeze/pull/76) |
@@ -89,6 +90,7 @@
 | [herdr-redline](https://github.com/iampedii/herdr-redline/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۱ | رنگ‌بندی کد پس از پایان کامنت بلوکی در همان خط را اصلاح کردم. [درخواست ۷](https://github.com/iampedii/herdr-redline/pull/7) |
 | [Terbian](https://github.com/deepcodecreate/Terbian-Debian-For-Android/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۱ | رابط کاربری اندروید را به فارسی ترجمه کردم. [درخواست ۱](https://github.com/deepcodecreate/Terbian-Debian-For-Android/pull/1) |
 | [FastWorker](https://github.com/neul-labs/fastworker/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۱ | تستی را که به‌خاطر خاموش‌نشدن سرویس کشف گیر می‌کرد اصلاح کردم و هر ۱۷ تست کشف را دوباره به CI برگرداندم. [درخواست ۳۲](https://github.com/neul-labs/fastworker/pull/32) |
+| [VirtRig](https://github.com/WIKKIwk/VirtRig/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۱ | پروفایل آمادهٔ Modbus RTU-over-TCP با اتصال محلی و تست رگرسیون با یک کلاینت مستقل اضافه کردم. [درخواست ۳۶](https://github.com/WIKKIwk/VirtRig/pull/36) |
 | [rankmill](https://github.com/Wareeday/rankmill/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۱ | بررسی هم‌پوشانی داده‌های آموزش و آزمون را برای پرس‌وجوهایی که فقط داوری صفر دارند اصلاح کردم. [درخواست ۱۳۰](https://github.com/Wareeday/rankmill/pull/130) |
 | [work-buddy-rtl](https://github.com/MohammadMehdiSadeghi/work-buddy-rtl/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۱ | اثر اعداد و علائم ابتدای متن را بر تشخیص جهت نوشتار برطرف کردم. [درخواست ۱](https://github.com/MohammadMehdiSadeghi/work-buddy-rtl/pull/1) |
 | [Lyrix Player](https://github.com/ahmadrezagh671/LyrixPlayer/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۱ | امکان پرش با لمس واژه‌های زمان‌دار متن ترانه و تکرار یک خط برای تمرین را اضافه کردم. [درخواست ۱](https://github.com/ahmadrezagh671/LyrixPlayer/pull/1) |
