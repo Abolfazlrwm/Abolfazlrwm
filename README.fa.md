@@ -71,13 +71,13 @@
 
 <div dir="rtl">
 
-**۱۰۱ مشارکت پذیرفته‌شده در ۲۳ پروژهٔ عمومی** · <sub>تا ۲۳ دسامبر ۲۰۲۶: [۱۰۰ PR ادغام‌شده](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3AAbolfazlrwm+-user%3AAbolfazlrwm&type=pullrequests) و [۱ مشارکت ادغام‌شده به‌صورت مستقیم](https://github.com/arthurdejong/python-stdnum/commit/bd0399700ef45f4c54dce281f586f9744521d880) (python-stdnum شمارهٔ ۵۳۶). پروژه‌ها به ترتیب تعداد ستاره در گیت‌هاب مرتب شده‌اند.</sub>
+**۱۰۳ مشارکت پذیرفته‌شده در ۲۳ پروژهٔ عمومی** · <sub>تا ۲۴ دسامبر ۲۰۲۶: [۱۰۲ PR ادغام‌شده](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3AAbolfazlrwm+-user%3AAbolfazlrwm&type=pullrequests) و [۱ مشارکت ادغام‌شده به‌صورت مستقیم](https://github.com/arthurdejong/python-stdnum/commit/bd0399700ef45f4c54dce281f586f9744521d880) (python-stdnum شمارهٔ ۵۳۶). پروژه‌ها به ترتیب تعداد ستاره در گیت‌هاب مرتب شده‌اند.</sub>
 
 | پروژه | تعداد ادغام‌ها | نمونهٔ مشارکت |
 | ---: | :---: | ---: |
 | [Quasar](https://github.com/quasarframework/quasar/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۱ | ترجمه‌های فارسی باز و بسته کردن بخش‌ها، پیمایش تاریخ و ویرایشگر متن را اصلاح کردم. [درخواست ۱۸۶۴۷](https://github.com/quasarframework/quasar/pull/18647) |
 | [GenOffice](https://github.com/genspark-ai/genoffice/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۳ | مشکل ناپدید شدن سایر ویرایش‌ها پس از حذف پیوند در یک پاراگراف ورد را رفع کردم. [درخواست ۳۰۱۳](https://github.com/genspark-ai/genoffice/pull/3013) |
-| [Linger](https://github.com/simplexai-labs/linger/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۷ | جلوی ذخیرهٔ تکراری پیش‌نویس را هنگام اجرای هم‌زمان دو کار گرفتم. [درخواست ۸۵۴](https://github.com/simplexai-labs/linger/pull/854) |
+| [Linger](https://github.com/simplexai-labs/linger/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۹ | جلوی ذخیرهٔ تکراری پیش‌نویس را هنگام اجرای هم‌زمان دو کار گرفتم. [درخواست ۸۵۴](https://github.com/simplexai-labs/linger/pull/854) |
 | [Cowrie](https://github.com/cowrie/cowrie/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۶ | مشکل مسیرها در ویندوز را برطرف کردم تا فایل‌های زیرپوشه‌ها جا نمانند. [درخواست ۴۰۸۵۰](https://github.com/cowrie/cowrie/pull/40850) |
 | [MUI X](https://github.com/mui/mui-x/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۱ | ترجمهٔ فارسی (fa-IR) کامپوننت‌های نمودار را اضافه کردم. [درخواست ۲۴۶۱۷](https://github.com/mui/mui-x/pull/24617) |
 | [Roomy](https://github.com/krezio/roomy/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | ۴ | برای بررسی سن فایل و محاسبهٔ فضای آزادشده پس از پاک‌سازی تست نوشتم. [درخواست ۲۲](https://github.com/krezio/roomy/pull/22) |

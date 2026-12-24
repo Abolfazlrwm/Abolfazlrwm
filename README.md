@@ -57,13 +57,13 @@ I build backend systems and tools that transcribe Persian speech, search documen
 <details>
 <summary>All projects and merged pull requests</summary>
 
-**101 accepted contributions across 23 public projects** · <sub>As of 23 Dec 2026: [100 merged PRs](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3AAbolfazlrwm+-user%3AAbolfazlrwm&type=pullrequests) and [1 integrated directly](https://github.com/arthurdejong/python-stdnum/commit/bd0399700ef45f4c54dce281f586f9744521d880) (python-stdnum #536). Projects are ordered by GitHub stars.</sub>
+**103 accepted contributions across 23 public projects** · <sub>As of 24 Dec 2026: [102 merged PRs](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3AAbolfazlrwm+-user%3AAbolfazlrwm&type=pullrequests) and [1 integrated directly](https://github.com/arthurdejong/python-stdnum/commit/bd0399700ef45f4c54dce281f586f9744521d880) (python-stdnum #536). Projects are ordered by GitHub stars.</sub>
 
 | Project | Merged PRs | Selected contribution |
 | :--- | :---: | :--- |
 | [Quasar](https://github.com/quasarframework/quasar/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 1 | Corrected Persian translations for expansion controls, date navigation and rich-text editing. [#18647](https://github.com/quasarframework/quasar/pull/18647) |
 | [GenOffice](https://github.com/genspark-ai/genoffice/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 3 | Kept tracked edits visible after a link was deleted in a Word paragraph. [#3013](https://github.com/genspark-ai/genoffice/pull/3013) |
-| [Linger](https://github.com/simplexai-labs/linger/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 7 | Prevented concurrent jobs from saving the same draft twice. [#854](https://github.com/simplexai-labs/linger/pull/854) |
+| [Linger](https://github.com/simplexai-labs/linger/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 9 | Prevented concurrent jobs from saving the same draft twice. [#854](https://github.com/simplexai-labs/linger/pull/854) |
 | [Cowrie](https://github.com/cowrie/cowrie/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 6 | Fixed a Windows path issue that caused nested files to be skipped. [#40850](https://github.com/cowrie/cowrie/pull/40850) |
 | [MUI X](https://github.com/mui/mui-x/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 1 | Added the Persian (fa-IR) locale for the Charts components. [#24617](https://github.com/mui/mui-x/pull/24617) |
 | [Roomy](https://github.com/krezio/roomy/pulls?q=is%3Apr+is%3Amerged+author%3AAbolfazlrwm) | 4 | Added tests for file age checks and space reclaimed during disk cleanup. [#22](https://github.com/krezio/roomy/pull/22) |
